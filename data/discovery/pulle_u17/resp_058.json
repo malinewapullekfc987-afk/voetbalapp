@@ -1,0 +1,1035 @@
+{
+  "ROUTES": {
+    "events-calendar": "evenementen-kalender",
+    "events": "evenementen",
+    "event": "evenement",
+    "match": "wedstrijd",
+    "news": "nieuws",
+    "team": "ploeg",
+    "series": "competitie",
+    "player": "speler",
+    "international": "international",
+    "club": "club",
+    ":slug": ":slug",
+    ":id": ":id",
+    ":clubid": ":clubid",
+    ":answerid": ":answerid",
+    ":faqid": ":faqid",
+    "faq": "faq",
+    "answer": "antwoord",
+    "overview": "overzicht",
+    "calendar": "kalender",
+    "ranking": "rangschikking",
+    "members": "leden",
+    "teams": "ploegen",
+    "info": "info",
+    "search": "zoeken",
+    "login": "aanmelden",
+    "register": "registreren",
+    "favorites": "favorieten",
+    "settings": "instellingen",
+    "activate-account": "account-activeren",
+    "callback": "callback",
+    "cards": "kaarten",
+    "page-not-found": "pagina-niet-gevonden",
+    "forgot-password": "wachtwoord-vergeten",
+    "verify-new-password": "bevestig-nieuw-wachtwoord",
+    "mail-sent": "email-verzonden",
+    "career": "carriere",
+    "international-game": "internationale-wedstrijd",
+    "venues": "terreinen",
+    "upcoming-matches": "komende-wedstrijden",
+    "newsletters": "nieuwsbrieven",
+    "preference-center": "voorkeuren",
+    "unsubscribe": "uitschrijven",
+    "subscribe": "inschrijven",
+    "subscribe-successful": "succes",
+    "verify-subscription": "bevestig",
+    "preview": "preview"
+  },
+  "home-highlight": {
+    "read-more": "Lees meer"
+  },
+  "header": {
+    "kbvb": "RBFA",
+    "voetbalvlaanderen": "Voetbal Vlaanderen",
+    "acff": "FFA",
+    "language": {
+      "choose": "Kies je taal"
+    },
+    "newsletter": "Nieuwsbrief",
+    "tickets": "Tickets",
+    "buy-tickets": "Koop tickets",
+    "shop": "Shop",
+    "fanshop": "Shop",
+    "fanclub": "Fanclub",
+    "my-profile": "Profiel",
+    "need-help": "Hulp",
+    "anderesites": "Andere sites",
+    "futsal": "Futsal",
+    "ekickoff": "E-Kickoff",
+    "sportleven": "Sportleven",
+    "wedstrijdbladen": "Wedstrijdbladen",
+    "comeTogether": "Come Together",
+    "refassist": "RefAssist",
+    "meldpunt": "Meldpunt",
+    "myAcademy": "My Academy"
+  },
+  "footer": {
+    "download-app": "Download gratis de RBFA app",
+    "social-media": "Volg ons via",
+    "newsletter": "Nieuwsbrief",
+    "newsletter-signup": "Schrijf je in voor onze nieuwsbrief",
+    "app-store": "Download uit de App Store",
+    "play-store": "Download uit Google Play",
+    "address-vv": {
+      "addressline1": "Voetbal Vlaanderen",
+      "addressline2": "Romeinsesteenweg 468",
+      "addressline3": "1853 Strombeek-Bever",
+      "telephoneNumber": "+32.2.477.12.45"
+    },
+    "address-bf": {
+      "addressline1": "Koninklijke Belgische Voetbalbond",
+      "addressline2": "Brusselsestraat 480",
+      "addressline3": "1480 Tubeke",
+      "telephoneNumber": "+32.2.477.12.11"
+    }
+  },
+  "menu": {
+    "uitgelichtIn": "Uitgelicht in",
+    "overzicht": "Overzicht",
+    "discover-more": "Ontdek meer",
+    "choose": "Maak je keuze"
+  },
+  "date": {
+    "at": "om"
+  },
+  "pager": {
+    "results": "van de {{total}} resultaten"
+  },
+  "overview-news": {
+    "title": "Nieuws",
+    "title_about": "Nieuws over {{tag}}",
+    "filter": {
+      "all": "Alles",
+      "video": "Toon alleen video's",
+      "delete": "Filter verwijderen"
+    },
+    "read-more": "Laad meer nieuws",
+    "all-news": "Alle nieuws",
+    "related-news": "Gerelateerd nieuws"
+  },
+  "detail-news": {
+    "tags-heading": "Meer lezen over:",
+    "back-to-overview": "Terug naar overzicht"
+  },
+  "cta": {
+    "read-more": "Lees meer",
+    "read-less": "Verbergen"
+  },
+  "content-page": {
+    "all-news": "Alle nieuws over {{tag}}",
+    "event-calendar": "Volledige kalender",
+    "calendar-title": "Kalender",
+    "news-title": "Nieuws",
+    "cancellations": {
+      "lastupdated": "Laatste update:",
+      "nocancellations": "Geen afgelastingen."
+    }
+  },
+  "event": {
+    "calendar": "Kalender",
+    "organised-by": "Wedstrijd georganiseerd door",
+    "info": "Info",
+    "what": "Wat",
+    "where": "Waar",
+    "when": "Wanneer",
+    "match-report": "Wedstrijdverslag",
+    "match-end": "Einde van de wedstrijd",
+    "penalty-end": "Einde van de strafschoppen {{homeScore}} - {{awayScore}}",
+    "kickoff": "Aftrap",
+    "lineup": "Opstellingen",
+    "trainer": "Trainer",
+    "substitutes": "Wisselspelers",
+    "staff": "Staf",
+    "match-info": "Wedstrijdinfo",
+    "referees": "Scheidsrechters",
+    "city": "Stad",
+    "stadium": "Stadion",
+    "field-type": "Type veld",
+    "referee": "Scheidsrechter",
+    "ranking": "Rangschikking",
+    "back-to-overview": "Terug naar overzicht",
+    "pitch": "Terrein",
+    "not-available": "N/A",
+    "type": {
+      "championship": "Kampioenschap",
+      "national": "Nationaal",
+      "cupaschampionship": "Cup als kampioenschap",
+      "cup": "Cup",
+      "friendly": "Vriendschappelijk",
+      "tournament": "Tornooi",
+      "international": "Internationaal",
+      "natteam": "Interland"
+    },
+    "match-event": {
+      "goal": "Doelpunt",
+      "goalScored": "Doelpunt",
+      "in": "Speler ingebracht",
+      "minuteIn": "Speler ingebracht",
+      "out": "Speler gewisseld",
+      "minuteOut": "Speler gewisseld",
+      "og": "Eigen doelpunt",
+      "owngoal": "Eigen doelpunt",
+      "ownGoalScored": "Eigen doelpunt",
+      "penalty": "Penalty gescoord",
+      "penaltyScored": "Penalty gescoord",
+      "penaltymiss": "Penalty gemist",
+      "red": "Rechtstreekse uitsluiting",
+      "redCard": "Rechtstreekse uitsluiting",
+      "yellow": "Gele kaart",
+      "yellowCard": "Gele kaart",
+      "yellowred": "Uitsluiting na twee gele kaarten",
+      "yellowRedCard": "Uitsluiting na twee gele kaarten"
+    },
+    "international-match-event": {
+      "goalscored": "Doelpunt",
+      "minutein": "Speler ingebracht",
+      "minuteout": "Speler gewisseld",
+      "owngoalscored": "Eigen doelpunt",
+      "penaltyscored": "Penalty gescoord",
+      "penaltymiss": "Penalty gemist",
+      "redcard": "Rechtstreekse uitsluiting",
+      "yellowcard": "Gele kaart",
+      "yellowredcard": "Uitsluiting na twee gele kaarten"
+    },
+    "filter": {
+      "title": "Filter",
+      "type": "Type",
+      "filter-by-type": "Filter op:",
+      "all-months": "Alle maanden"
+    }
+  },
+  "player-detail": {
+    "career": "Carrière",
+    "whistle": "Wedstrijden",
+    "goal": "Doelpunten",
+    "yellow": "Gele kaarten",
+    "red": "Rechtstreekse uitsluitingen",
+    "yellowred": "Uitsluiting na twee gele kaarten",
+    "chosen": "Basisspeler",
+    "transfer": "In",
+    "bench": "Wisselspeler"
+  },
+  "international-detail": {
+    "info": "Spelerinfo",
+    "career": "International"
+  },
+  "team": {
+    "players": {
+      "players": "Spelers",
+      "staff": "Staf",
+      "games": "{{amount}} wedstrijden",
+      "one-game": "1 wedstrijd",
+      "goals": "{{amount}} doelpunten",
+      "one-goal": "1 doelpunt"
+    },
+    "nav": {
+      "overview": "Overzicht en rangschikking",
+      "calendar": "Kalender en uitslagen",
+      "ranking": "Rangschikking",
+      "players-staff": "Spelers en staf"
+    },
+    "overview": {
+      "full-calendar": "Volledige kalender",
+      "previous-game": "Laatste wedstrijd",
+      "next-game": "Komende wedstrijd",
+      "full-ranking": "Volledige rangschikking",
+      "series": "Competities"
+    },
+    "ranking": {
+      "team": "Ploeg"
+    },
+    "calendar": {
+      "sort": "Sorteer",
+      "date-asc": "Datum oplopend",
+      "date-desc": "Datum aflopend"
+    }
+  },
+  "club": {
+    "registration-number": "Stamnummer",
+    "part-of": "Lid van",
+    "nav": {
+      "overview": "Overzicht",
+      "info": "Clubinfo",
+      "teams": "Ploegen",
+      "cards": "Kaarten",
+      "venues": "Terreinen",
+      "upcoming-matches": "Komende wedstrijden"
+    },
+    "overview": {
+      "info": "Algemene info",
+      "language": "Taal",
+      "vat": "Btw-nummer",
+      "clubcolors": "Clubkleuren",
+      "national": "Nationaal",
+      "correspondent-address": "Correspondentieadres",
+      "correspondent": "Gerechtigd correspondent",
+      "name": "Naam",
+      "address": "Adres",
+      "phone": "Telefoon",
+      "mail": "E-mail",
+      "visit-website": "Bezoek website",
+      "highest-classified": "Hoogst geklasseerde ploeg",
+      "all-teams": "Alle ploegen",
+      "arena": "Stadion",
+      "calculate-route": "Bereken route",
+      "fax": "Fax",
+      "label": "Jeugdlabel",
+      "no-label": "Momenteel geen label",
+      "no-youth": "Momenteel geen jeugdwerking",
+      "discipline": "Discipline",
+      "disciplines": {
+        "beachsoccer": "Beach soccer",
+        "esports": "E-sport",
+        "homeless": "Homeless",
+        "gfootball": "G-voetbal",
+        "football": "Voetbal",
+        "futsal": "Futsal",
+        "minifoot": "Minivoetbal",
+        "walkingfootball": "Wandelvoetbal"
+      },
+      "level": "Niveau jeugd",
+      "type": "Type",
+      "no-type": "Momenteel geen type",
+      "levels": {
+        "elite": "Elite",
+        "iris": "Iris",
+        "interprovincial": "Interprovinciaal",
+        "regional": "Gewestelijk",
+        "recreative": "Recreatief",
+        "provincial": "Provinciaal",
+        "competitive": "Competitief"
+      }
+    },
+    "info": {
+      "contacts": "Contactpersonen",
+      "First": "Thuisshirt",
+      "Second": "Uitshirt",
+      "other": "Andere",
+      "shirt": "Shirt",
+      "short": "Short",
+      "socks": "Sokken"
+    },
+    "teams": {
+      "teams": "Ploegen"
+    },
+    "cards": {
+      "championshipgames": "Kampioenschapswedstrijden",
+      "championshipgames_final": "Eindrondewedstrijden",
+      "cupgames": "Bekerwedstrijden",
+      "player": "Speler",
+      "card": "Kaart",
+      "date": "Datum",
+      "team": "Ploeg",
+      "province": "Provincie",
+      "organisation": "Organisatie",
+      "types": {
+        "yellow": "Gele kaart",
+        "red": "Rechtstreekse uitsluiting",
+        "yellowred": "Uitsluiting na twee gele kaarten"
+      }
+    },
+    "ground": {
+      "block": "Blok",
+      "grounds": "Terreinen",
+      "synthetic": "Synthetisch",
+      "lux": "Lux",
+      "phone": "Telefoon",
+      "location-defibrillator": "Locatie defibrillator",
+      "no-location-defibrillator": "Niet vermeld"
+    }
+  },
+  "series": {
+    "organised-by": "Georganiseerd door",
+    "series": "Competitie",
+    "no-matches": "Geen wedstrijden voor de geselecteerde periode.",
+    "no-ranking": "Er is geen rangschikking gevonden voor deze competitie.",
+    "tabs": {
+      "overview": "Overzicht",
+      "calendar": "Kalender en uitslagen",
+      "ranking": "Rangschikking",
+      "fairplay": "Fair play"
+    },
+    "ranking": {
+      "team": "Ploeg"
+    },
+    "overview": {
+      "ranking": "Podium",
+      "calendar": "Kalender en uitslagen",
+      "full-ranking": "Volledige rangschikking",
+      "fairplay-ranking": "Fair play",
+      "full-calendar": "Volledige kalender",
+      "previous-matches": "Laatste wedstrijden",
+      "next-matches": "Komende wedstrijden"
+    },
+    "period": {
+      "generalRanking": "Algemeen",
+      "firstPeriodRanking": "Periode 1",
+      "secondPeriodRanking": "Periode 2",
+      "thirdPeriodRanking": "Periode 3",
+      "fourthPeriodRanking": "Periode 4",
+      "fifthPeriodRanking": "Periode 5",
+      "sixthPeriodRanking": "Periode 6",
+      "seventhPeriodRanking": "Periode 7"
+    }
+  },
+  "gameCard": {
+    "penalties": "Strafschoppen"
+  },
+  "statistics": {
+    "FP": "FP %",
+    "FP-tooltip": "Fair play wordt in % berekend per gespeelde wedstrijd op 5 parameters indien van toepassing (spelers, fairplayouder, supporters, trainer, afgevaardigde)",
+    "PTN": "PTN",
+    "M": "M",
+    "M+": "W",
+    "M-": "V",
+    "M=": "G",
+    "+": "+",
+    "-": "-",
+    "+/-": "+/-"
+  },
+  "fieldType": {
+    "synthetic": "Kunstgras"
+  },
+  "cookie-consent": {
+    "title": "Deze website gebruikt cookies",
+    "description": "Wij gebruiken cookies om onze websites en apps beter te laten werken en jouw surfervaring te optimaliseren.",
+    "agree": "Ik ga akkoord",
+    "more-info": "Meer informatie"
+  },
+  "event-calendar": {
+    "buy-tickets": "Koop tickets",
+    "filter-month": "Selecteer op maand"
+  },
+  "month": {
+    "01": "januari",
+    "02": "februari",
+    "03": "maart",
+    "04": "april",
+    "05": "mei",
+    "06": "juni",
+    "07": "juli",
+    "08": "augustus",
+    "09": "september",
+    "10": "oktober",
+    "11": "november",
+    "12": "december"
+  },
+  "highlight": {
+    "badge": "In de kijker"
+  },
+  "search": {
+    "placeholder": "Zoek een club, competitie, speler, informatie, …",
+    "placeholder-top": "Wat zoek je?",
+    "title-about": "{{amount}} resultaten over '{{about}}'",
+    "title-about-singular": "1 resultaat over '{{about}}'",
+    "plays-for": "Speelt bij {{teams}}",
+    "news": "Nieuws",
+    "information": "Informatie",
+    "event": "Evenement",
+    "profile": "Profiel",
+    "career": "Internationale carrière",
+    "filter": {
+      "all": "Alle",
+      "information": "Informatie",
+      "news": "Nieuws",
+      "event": "Kalender",
+      "match": "Kalender",
+      "club": "Clubs",
+      "team": "Ploegen",
+      "player": "Spelers",
+      "interplayer": "International",
+      "competition": "Competities",
+      "title": "Filter",
+      "type": "Type",
+      "filter-by-type": "Filter op type:",
+      "organisation": "Organisatie",
+      "nationalTeams": "Nationale teams",
+      "various": "Varia",
+      "getInAction": "Zelf in actie",
+      "competitions": "Competities",
+      "filters": "Filters",
+      "faq": "FAQ"
+    },
+    "group": {
+      "information": "Informatie",
+      "information-plural": "Informatie",
+      "news": "Nieuws",
+      "news-plural": "Nieuws",
+      "match": "Kalender",
+      "match-plural": "Kalender",
+      "club": "Club",
+      "club-plural": "Clubs",
+      "team": "Ploeg",
+      "team-plural": "Ploegen",
+      "interplayer": "Speler/Speelster",
+      "interplayer-plural": "Spelers/Speelsters",
+      "competition": "Competitie",
+      "competition-plural": "Competities",
+      "faq": "FAQ",
+      "faq-plural": "FAQ"
+    },
+    "more": {
+      "information": "Meer informatie",
+      "news": "Meer nieuws",
+      "match": "Meer kalender",
+      "club": "Meer clubs",
+      "team": "Meer ploegen",
+      "interplayer": "Meer spelers",
+      "competition": "Meer competities",
+      "faq": "Meer FAQ"
+    },
+    "most-searched": "Meest populaire zoekopdrachten",
+    "recently-searched": "Recente zoekopdrachten",
+    "no-results": {
+      "message": "We hebben geen resultaten gevonden die overeenkomen met jouw zoekopdracht. Je zoektermen kunnen onvolledig zijn. Probeer specifieker te zijn. Ben je op zoek naar een competitie? Dan kun je onze ",
+      "competition-finder": "Competition finder",
+      "message-suffix": " gebruiken.",
+      "link-competition-finder": "/nl/competition-finder",
+      "link-competition-finder-VV": "/competitie/competition-finder"
+    }
+  },
+  "projects": {
+    "projects": "Projecten",
+    "all-projects": "Alle projecten",
+    "read-more": "Meer lezen"
+  },
+  "home": {
+    "all-news": "Lees meer nieuws"
+  },
+  "provinces": {
+    "title": "Provincie",
+    "antwerpen": "Antwerpen",
+    "brabant": "Brabant & Brussel",
+    "henegouwen": "Henegouwen",
+    "luik": "Luik",
+    "limburg": "Limburg",
+    "luxemburg": "Luxemburg",
+    "namen": "Namen",
+    "oost-vlaanderen": "Oost-Vlaanderen",
+    "west-vlaanderen": "West-Vlaanderen"
+  },
+  "personalisation": {
+    "login": {
+      "title": "Inloggen",
+      "register": {
+        "question": "Nog geen account?",
+        "link": "Maak nu je gratis account aan"
+      },
+      "method": "Inloggen met",
+      "separator": "of",
+      "email": "E-mailadres",
+      "password": "Wachtwoord",
+      "password-reset": "Wachtwoord vergeten?",
+      "cta-login": "Log in",
+      "UserNotFoundException": "Geen gebruiker met dit e-mail adres geregistreerd",
+      "UserNotConfirmedException": "Gebruiker is nog niet geactiveerd",
+      "NotAuthorizedException": "Het wachtwoord dat je hebt ingegeven is niet correct",
+      "exceeded": "Teveel pogingen. Gelieve later opnieuw te proberen."
+    },
+    "register": {
+      "title": "Account aanmaken",
+      "login": {
+        "question": "Al een account?",
+        "link": "Log je dan hier in"
+      },
+      "method": "Doorgaan met",
+      "separator": "of",
+      "firstname": "Je voornaam",
+      "name": "Je naam",
+      "email": "Je e-mailadres",
+      "password": "Kies een wachtwoord",
+      "password-req1": "Minimum 8 karakters",
+      "password-req2": "Moet één of meer cijfers bevatten",
+      "password-req3": "Moet één of meer speciale karakters bevatten",
+      "password-req4": "Moet één of meer hoofdletters bevatten",
+      "cta-register": "Maak je gratis account",
+      "terms": "Je gaat akkoord met de algemene voorwaarden wanneer je een account aanmaakt."
+    },
+    "account-info": {
+      "title": "Waarom een account?",
+      "description": "In hac habitasse platea dictumst. Vivamus adipiscing fermentum quam volutpat aliquam. Integer et elit..",
+      "benefits": {
+        "one": "Officiële rangschikkingen van alle afdelingen",
+        "two": "Volg de prestaties van je kind, vriend of elke andere speler",
+        "three": "Meldingen wanneer een wedstrijd wordt afgelast",
+        "four": "Ontdek welke wedstrijden je vrienden zullen bijwonen"
+      },
+      "cta": "Maak je gratis account"
+    },
+    "activate-account": {
+      "page-title": "Account activeren",
+      "title": "Bevestigingsmail is verstuurd",
+      "intro": "We hebben een e-mail verzonden naar <b>{{email}}</b>",
+      "email": "E-mail",
+      "activationcode": "Activatie code",
+      "activate": "Activeren",
+      "error-email": "Er bestaat al een account voor dit e-mail adres. <a href='{{login}}'>Inloggen</a> of ben je je <a href='{{resetpassword}}'>wachtwoord vergeten</a>?",
+      "invalid-email": "Dit e-mail adres is niet geldig",
+      "error-password": "Dit wachtwoord voldoet niet aan de veiligheidsvoorwaarden",
+      "account-activated": "Je account is geactiveerd. Je kan nu inloggen met je e-mail adres en wachtwoord",
+      "password-reset": "Je hebt je wachtwoord gewijzigd. Je kan je nu met dit nieuwe wachtwoord inloggen."
+    },
+    "activate-email": {
+      "code-mismatch": "De activatiecode is ongeldig",
+      "unauthorized": "Je moet ingelogd zijn om je nieuwe e-mailadres te bevestigen. Log je in met je nieuwe e-mail adres en klik opnieuw op de link in de bevestigingsmail"
+    },
+    "reactivate-account": {
+      "title": "Activatiemail is opnieuw verstuurd",
+      "intro": "We hebben een e-mail verzonden naar {{email}}",
+      "invalid-title": "Activatie niet gelukt",
+      "invalid-expired": "De activatiecode is verlopen. Klik hier om een nieuwe activatiecode te verzenden.",
+      "invalid-missing": "Gebruikersnaam en/of activatiecode ontbreekt. Gebruik de link in de activatiemail om je account te activeren.",
+      "invalid-not-authorized": "Deze gebruiker is reeds geactiveerd.",
+      "reactivate": "Verzend nieuwe activatiecode"
+    },
+    "settings": {
+      "personaldata": "Persoonsgegevens",
+      "account": "Account",
+      "firstname": "Voornaam",
+      "name": "Naam",
+      "preferred-language": "Voorkeurstaal",
+      "birthdate": "Geboortedatum",
+      "email": "E-mailadres",
+      "current-password": "Huidig wachtwoord",
+      "new-password": "Nieuw wachtwoord",
+      "delete": "Account verwijderen",
+      "save": "Opslaan",
+      "popup": {
+        "title": "Account verwijderen?",
+        "content": "Weet je zeker dat je jouw account wilt verwijderen? Als je Mijn Voetbal weer wilt gebruiken, zul je opnieuw moeten registreren.",
+        "cancel": "Annuleren",
+        "cta": "Verwijderen"
+      },
+      "submit": {
+        "password-change": "Je hebt je wachtwoord gewijzigd. Je kan er volgende keer al mee inloggen.",
+        "email-change": "Je bent er bijna! We hebben je een email gestuurd om je nieuwe email adres te bevestigen.",
+        "privacy-change": "We hebben privacy settings opgeslagen.",
+        "general": "We hebben uw wijzigingen opgeslagen."
+      },
+      "errors": {
+        "current-password": "Gelieve je huidige wachtwoord correct in te geven.",
+        "new-password": "Het nieuwe wachtwoord voldoet niet aan de minimum voorwaarden.",
+        "preferred-language": "Gelieve een taal te kiezen.",
+        "privacy-option": "Gelieve de privacyverklaring te aanvaarden."
+      }
+    },
+    "favorites": {
+      "all": "Alles",
+      "teams": "Ploegen",
+      "series": "Competities",
+      "players": "Spelers"
+    },
+    "system-feedback": {
+      "password-reset": {
+        "email-sent": {
+          "title": "Check je e-mail",
+          "content": "Gelukt! We hebben je een e-mail gestuurd naar <b>{{email}}</b> met instructies om je wachtwoord te herstellen."
+        },
+        "completed": {
+          "title": "Helemaal klaar",
+          "content": "Je wachtwoord is veranderd. Je kan je nu opnieuw inloggen."
+        }
+      }
+    },
+    "forgot-password": {
+      "title": "Je wachtwoord vergeten?",
+      "intro": "Geen zorgen. We e-mailen je de instructies om je wachtwoord opnieuw in te stellen.",
+      "change-password": "Herstel wachtwoord",
+      "back-home": "Terug naar de hoofdpagina",
+      "submit": "Submit",
+      "new-password": "Nieuw wachtwoord",
+      "email-not-found": "Geen gebruiker met dit e-mail adres geregistreerd",
+      "limit-exceeded": "Teveel pogingen. Gelieve later opnieuw te proberen."
+    },
+    "new-password": {
+      "title": "Je wachtwoord herstellen",
+      "intro": "Bijna klaar. Vul je nieuwe wachtwoord in en je kan weer verder.",
+      "new-password": "Nieuw wachtwoord",
+      "submit": "Herstel wachtwoord",
+      "missing-email": "Er ging iets fout bij het instellen van je nieuw wachtwoord",
+      "missing-email-instructions": "Probeer opnieuw via de link in de e-mail",
+      "expired-code": "De activatiecode is verlopen. Vraag een nieuwe code aan"
+    },
+    "mail-sent": {
+      "title": "Check je e-mail",
+      "info": "Als de e-mail niet in je inbox verschijnt, kijk dan zeker ook je spam folder na.",
+      "cta": "Terug naar de hoofdpagina"
+    },
+    "privacy": {
+      "title": "Privacy",
+      "intro": "Ik verklaar:",
+      "required": "Verplicht",
+      "optional": "Optioneel",
+      "explanation": {
+        "bronze": "<p>KBVB verzamelt enkel basisgegevens die je ons verstrekt of minimale gegevens om de functionaliteit en veiligheid van de website of app te garanderen (bv. minimale cookies of online identifiers). Verwerkingen van deze gegevens beperken zich tot verwerkingen om de dienst te laten functioneren en worden automatisch ingeschakeld als u de site of app bezoekt.</p>",
+        "silver": "<p>KBVB verzamelt enkel basisgegevens die je ons verstrekt of minimale gegevens om de functionaliteit en veiligheid van de website of app te garanderen (bv. minimale cookies of online identifiers). Verwerkingen van deze gegevens beperken zich tot verwerkingen om de dienst te laten functioneren en worden automatisch ingeschakeld als u de site of app bezoekt.</p><p>Bovenop je basisgegevens, minimale gegevens om de website of app goed te laten functioneren en je voorkeuren, gedrag en sociale interacties op de platformen van KBVB, houden we ook rekening met je interesses, aankopen op KBVB platformen en gedrag op sociale media indien je deze linkt aan jouw account. Hierdoor kunnen we alle communicatie en berichtgeving op de KBVB platformen, inclusief commerciële inhoud van KBVB en haar partners maximaal op jou afstemmen. Doorgifte van jouw gegevens aan externe partijen gebeurt enkel in het kader van voorgaande doeleinden waardoor zij deze gegevens niet voor eigen doeleinden mogen gebruiken.</p>",
+        "gold": "<p>KBVB verzamelt enkel basisgegevens die je ons verstrekt of minimale gegevens om de functionaliteit en veiligheid van de website of app te garanderen (bv. minimale cookies of online identifiers). Verwerkingen van deze gegevens beperken zich tot verwerkingen om de dienst te laten functioneren en worden automatisch ingeschakeld als u de site of app bezoekt.</p><p>Bovenop je basisgegevens en de minimale gegevens om de website of app goed te laten functioneren, verwerkt KBVB ook andere gegevens, zoals bijvoorbeeld je voorkeuren en gedrag op de platformen van KBVB, sociale interacties en analyse van het gebruik. Hierdoor krijgen we door profilering een beter beeld van jouw interessegebieden en kunnen we ook gepersonaliseerde content weergeven die de beleving en omkadering van je sportieve activiteiten moeten verrijken.</p>",
+        "platinum": "<p>KBVB verzamelt enkel basisgegevens die je ons verstrekt of minimale gegevens om de functionaliteit en veiligheid van de website of app te garanderen (bv. minimale cookies of online identifiers). Verwerkingen van deze gegevens beperken zich tot verwerkingen om de dienst te laten functioneren en worden automatisch ingeschakeld als u de site of app bezoekt.</p><p>Bovenop je basisgegevens, minimale gegevens om de website of app goed te laten functioneren en je voorkeuren, gedrag en sociale interacties op de platformen van KBVB, houden we ook rekening met je interesses, aankopen op KBVB platformen en gedrag op sociale media indien je deze linkt aan jouw account. Hierdoor kunnen we alle communicatie en berichtgeving, inclusief commerciële inhoud maximaal op jou afstemmen. Bovendien kom je ook in aanmerking om gerichte reclameacties of kortingen van partners van KBVB, haar vleugels of fanclub te ontvangen die eveneens afgestemd zijn op jouw voorkeuren.</p>"
+      },
+      "included": {
+        "bronze": "Algemene informatie te zien over KBVB en haar vleugels en rechtstreekse communicatie over jouw wedstrijden zoals afgelastingen of locatiegegevens",
+        "silver": "Een persoonlijke ervaring op de platformen van KBVB, haar vleugels en 1895 waarop je actief bent met gepersonaliseerde berichtgeving zoals de beleving rondom wedstrijden van Rode Duivels (informatie over publiek transport, mogelijkheid tot carpoolen, toegang tot parkeerplaatsen, ...)",
+        "gold": "Een 100% gepersonaliseerde ervaring met persoonlijke en commerciële berichtgeving op de platformen van KBVB, waarbij we ook rekening houden met de interessegebieden waarbinnen je surft en je gedrag op sociale media",
+        "platinum": "Gerichte commerciële informatie of acties van partners van KBVB, haar vleugels of fanclub op andere platformen dan deze van KBVB"
+      },
+      "not-included": {
+        "bronze": "Een persoonlijke ervaring op de platformen van KBVB__Extra voordelen zoals direct marketing, kortingen en gerichte reclameacties__Gepersonaliseerde berichtgeving en aanbevelingen binnen jouw interessegebieden",
+        "silver": "Een 100% gepersonaliseerde ervaring als aangeslotene van KBVB of haar vleugels waarbij we ook rekening houden met de interesse-gebieden waarbinnen je surft en je gedrag op sociale media__Gerichte commerciële informatie of acties van partners van KBVB, haar vleugels en 1895",
+        "gold": "Gerichte commerciële informatie of acties van partners van KBVB, haar vleugels of fanclub op andere platformen dan deze van KBVB",
+        "platinum": "Je mist niets"
+      }
+    }
+  },
+  "page-not-found": {
+    "oops": "Oeps!",
+    "notfound": "We kunnen de pagina die je zoekt niet vinden.",
+    "info": "Gebruik de navigatie of de zoekbalk om te vinden waar je naar op zoek bent.",
+    "help": "We helpen je terug op weg:",
+    "home": "Hoofdpagina",
+    "news": "Nieuws"
+  },
+  "sponsors": {
+    "title": "Onze partners",
+    "info": "Samen met onze partners dragen we een aantal fundamentele waarden uit: mensen verbinden, bijzondere momenten laten delen, en letterlijk en figuurlijk in beweging brengen",
+    "readmore": "Meer over onze partners"
+  },
+  "webforms": {
+    "date": {
+      "placeholder": "Selecteer een datum",
+      "reset-selection": "Selectie verwijderen"
+    },
+    "select": {
+      "placeholder": "Selecteer een optie"
+    },
+    "email": {
+      "confirm-email": "Bevestig het e-mailadres"
+    },
+    "validation": {
+      "required": "Dit veld is verplicht",
+      "date": "Deze datum is niet geldig",
+      "time": "Dit is geen geldig tijdstip",
+      "file-type": "Dit is geen geldig bestandstype",
+      "file-size": "Dit bestand is te groot",
+      "email": "Dit is geen geldige email",
+      "option": "Dit is geen geldige optie",
+      "generic": "Dit veld is niet geldig",
+      "same-email": "Het e-mailadres moet overeenstemmen met het vorige veld",
+      "all-required": "Gelieve alle verplichte velden in te vullen."
+    },
+    "submit": {
+      "title": "Verzenden",
+      "success": "Bedankt voor je inzending. We verwerken deze zo snel mogelijk.",
+      "error": "Er was een probleem met het verzenden van het formulier. Probeer opnieuw. Blijft het probleem bestaan? Meld het ons via <a href=\"mailto:support@rbfa.be\">support@rbfa.be</a>."
+    },
+    "file-upload": {
+      "no-file-chosen": "Geen bestand geselecteerd"
+    }
+  },
+  "favorites": {
+    "no-favorites": "Je hebt nog geen favorieten geselecteerd. Zoek je favoriete team, competitie of speler om deze als favoriet toe te voegen.",
+    "no-teams": "Je hebt nog momenteel nog geen favoriete teams geselecteerd.<br>Zoek je favoriete teams om deze als favoriet toe te voegen.",
+    "no-series": "Je hebt nog momenteel nog geen favoriete competities geselecteerd.<br>Zoek je favoriete competities om deze als favoriet toe te voegen.",
+    "no-players": "Je hebt nog momenteel nog geen favoriete spelers geselecteerd.<br>Zoek je favoriete spelers om deze als favoriet toe te voegen."
+  },
+  "national-games": {
+    "upcoming": {
+      "upcoming-events": "Komende events",
+      "list": "Volledige lijst"
+    },
+    "recent": {
+      "results": "Resultaten recente wedstrijden",
+      "list": "Alle resultaten",
+      "view": "Meer info"
+    }
+  },
+  "international-info-filter": {
+    "filter-team": "Kies een nationale ploeg",
+    "filter-team-hint": "Typ hier de naam van nationale ploeg",
+    "filter-team-hint-mobile": "Typ hier",
+    "filter-player": "Filter op speler",
+    "filter-player-hint": "Typ hier de naam van de speler",
+    "filter-player-hint-mobile": "Typ hier",
+    "filter-opponent": "Filter op tegenstander",
+    "filter-opponent-hint": "Typ hier de naam van het land",
+    "filter-opponent-hint-mobile": "Typ hier",
+    "filter-coach": "Filter op coach",
+    "filter-coach-hint": "Typ hier de naam van de coach",
+    "filter-coach-hint-mobile": "Typ hier",
+    "filter-start-date": "Filter op startdatum",
+    "filter-end-date": "Filter op einddatum",
+    "no-results": "Geen resultaten gevonden voor deze zoekopdracht.",
+    "search": "Zoek"
+  },
+  "officials": {
+    "ref": "Ref.",
+    "referee": "Scheidsrechter",
+    "firstAssistantReferee": "1ste ass.-scheids.",
+    "secondAssistantReferee": "2de ass.-scheids.",
+    "fourthOfficial": "4de scheidsrechter",
+    "fifthAssistantReferee": "1ste bijkomende ass.-scheids.",
+    "sixthAssistantReferee": "2de bijkomende ass.-scheids."
+  },
+  "international": {
+    "playerinfo": "Spelerinfo",
+    "birthday": "Geboortedatum",
+    "clubinfo": "Clubinfo",
+    "current-club": "Laatste club",
+    "previous-clubs": "Vorige club(s)",
+    "oneCap": "cap",
+    "moreCaps": "caps",
+    "oneSelection": "selectie",
+    "moreSelections": "selecties",
+    "oneGoal": "doelpunt",
+    "moreGoals": "doelpunten"
+  },
+  "internationals-overview": {
+    "name": "Naam",
+    "caps": "Cap(s)",
+    "selections": "Selecties",
+    "birthdate": "Geboortedatum"
+  },
+  "urls": {
+    "tickets": "https://tickets.rbfa.be/",
+    "fanclub": "https://tickets.rbfa.be/nl/1895",
+    "profile": "https://tickets.rbfa.be/nl/account",
+    "help": "https://rbfa.zendesk.com/hc/nl",
+    "terms": "/nl/terms-and-conditions",
+    "cookies": "/nl/cookies-bf",
+    "privacy": "/nl/privacy",
+    "partners": "/nl/over-ons/de-partners-van-de-kbvb",
+    "sportleven": "/nl/competities/sportleven",
+    "about": "/over-ons-0/contact",
+    "signup": "https://signup.rbfa.be/",
+    "RBFA": "//www.rbfa.be/",
+    "VV": "//www.voetbalvlaanderen.be",
+    "ACFF": "//www.ffa.be",
+    "comeTogether": "/nl/cometogether",
+    "exclusive-content": "/nl/exclusive-content",
+    "myAcademy": "https://myacademy.rbfa.be/public-discover"
+  },
+  "urls-bf": {
+    "about": "/nl/over-ons/contact"
+  },
+  "urls-vv": {
+    "partners": "http://www.rbfa.be/nl/Partners",
+    "sportleven": "/competitie/sportleven",
+    "newsletter": "/vv-nieuwsbrief",
+    "comeTogether": "https://www.rbfa.be/nl/cometogether",
+    "meldpunt": "/cometogether-vv",
+    "tickets": "https://tickets.rbfa.be/nl",
+    "fanclub": "https://tickets.rbfa.be/nl/1895",
+    "profile": "https://tickets.rbfa.be/nl/account",
+    "help": "https://voetbalvlaanderensupport.zendesk.com/hc/nl",
+    "myAcademy": "https://myacademy.rbfa.be/voetbalvlaanderen"
+  },
+  "urls-acff": {
+    "tickets": "https://tickets.rbfa.be/fr",
+    "fanclub": "https://tickets.rbfa.be/fr/1895",
+    "profile": "https://tickets.rbfa.be/fr/account",
+    "help": "https://ffa-be.zendesk.com/hc/fr"
+  },
+  "urls-fs": {
+    "about": "https://www.rbfa.be/nl/about-us"
+  },
+  "copyright": {
+    "belgianfootball": "© {{year}} Koninklijke Belgische Voetbalbond",
+    "voetbalvlaanderen": "© {{year}} Voetbal Vlaanderen - KBVB",
+    "acff": "© {{year}} FFA - URBSFA",
+    "futsal": "© {{year}} Belgian Futsal League - KBVB",
+    "webdesign": "Design door"
+  },
+  "select": {
+    "moreInfo": "Toon {{amount}} extra resultaten"
+  },
+  "committees": {
+    "title": "Commissies van de KBVB",
+    "composition": "Samenstelling",
+    "agenda": "Dagordes",
+    "reports": "Verslagen",
+    "members": "Leden",
+    "honoraryMembers": "Ereleden"
+  },
+  "stepper": {
+    "next": "Volgende",
+    "previous": "Vorige",
+    "submit": "Bevestigen"
+  },
+  "clubfinder": {
+    "current-location": "Gebruik mijn huidige locatie",
+    "current-location-error": "Huidige locatie niet beschikbaar.",
+    "try-again": "Probeer opnieuw.",
+    "map": "Kaart",
+    "list": "Lijst",
+    "distance": "Afstand",
+    "findclub": "Vind je club",
+    "no-results": "Er zijn geen resultaten gevonden voor je zoekopdracht.",
+    "steps": {
+      "location": "In welke regio zoek je een club?",
+      "gender": "Ben je man of vrouw?",
+      "birthyear": "Wanneer ben je geboren?",
+      "birthyear-placeholder": "Typ hier je geboortejaar",
+      "type": "Welk soort voetbal wil je spelen?",
+      "type-placeholder": "Selecteer je voetbalvorm",
+      "man": "Man",
+      "woman": "Vrouw",
+      "titles": {
+        "location": "Locatie",
+        "gender": "Geslacht",
+        "birthyear": "Leeftijd",
+        "type": "Voetbalvorm"
+      },
+      "football-types": {
+        "football": "Voetbal",
+        "futsal": "Futsal",
+        "minifoot": "Minivoetbal",
+        "gfootball": "G-Voetbal",
+        "walkingfootball": "Wandelvoetbal"
+      }
+    },
+    "cta": {
+      "placeholder": "Typ je postcode of gemeente",
+      "loading": "Even geduld"
+    }
+  },
+  "faq": {
+    "read-more": "Lees verder"
+  },
+  "print": "Kalender afdrukken",
+  "calendar-stepper": {
+    "search-calendar": "Bekijk de kalender",
+    "discipline": {
+      "question": "Welke voetbalvorm zoek je?",
+      "progress-bar": "Voetbalvorm"
+    },
+    "province": {
+      "question": "In welke provincie zoek je?",
+      "progress-bar": "Provincie"
+    },
+    "competition-type": {
+      "question": "Welke soort competitie zoek je?",
+      "progress-bar": "Type competitie",
+      "Kampioenschap": "Kampioenschap",
+      "BekerOVV": "Beker onder vorm van kampioenschap",
+      "BEKER": "Beker met rechtstreekse uitschakeling",
+      "VRIENDSCHAPPELIJK": "Vriendschappelijke wedstrijden",
+      "TORNOOI": "Tornooi"
+    },
+    "competition": {
+      "no-results": "Geen enkele competitie gevonden.",
+      "no-results-title": "Geen competitie",
+      "question": "Welke competitie?",
+      "progress-bar": "Competitie"
+    }
+  },
+  "related-popular-news": {
+    "related-title": "Gerelateerd nieuws",
+    "popular-read-more": "Naar nieuwsoverzicht",
+    "popular-title": "Meest gelezen nieuws"
+  },
+  "contrasting-text": {
+    "symbol": ","
+  },
+  "carousel": {
+    "load-more": "laad meer"
+  },
+  "gallery-item": {
+    "pictures": "afbeeldingen"
+  },
+  "newsletters": {
+    "title": "Nieuwsbrieven",
+    "preferences-title": "Communicatievoorkeuren",
+    "preference-center": {
+      "title": "Mijn voorkeuren",
+      "email": "Jouw voorkeuren voor",
+      "privacy-intro": "De privacy van onze gebruikers en het gebruik van persoonsgegevens zijn voor ons erg belangrijk. Meer informatie over onze",
+      "terms-link": "algemene voorwaarden",
+      "privacy-and": "&",
+      "privacy-link": "privacybeleid",
+      "error": "Er is iets misgelopen. Probeer later opnieuw.",
+      "save": "Opslaan",
+      "saved": "Je voorkeuren zijn opgeslagen."
+    },
+    "unsubscribe": {
+      "title": "Uitschrijving",
+      "message": "Uitschrijving geslaagd!<br><br>Je ontvangt deze nieuwsbrief niet meer. Je andere inschrijvingen blijven ongewijzigd.",
+      "message-named": "Uitschrijving geslaagd!<br><br>Je ontvangt <strong>{{name}}</strong> niet meer. Je andere inschrijvingen blijven ongewijzigd."
+    },
+    "subscribe": {
+      "title": "Communicatievoorkeuren",
+      "message": "Schrijf je in voor onze nieuwsbrief en ontvang als eerste het laatste nieuws, exclusieve voordelen en unieke ervaringen.<br><br>Wil je op de hoogte blijven van de Rode Duivels, Red Flames, nationale jeugdploegen of het Belgische voetbal in het algemeen? Vul je gegevens in en selecteer je interesses. Wij houden je op de hoogte van het nieuws dat voor jou telt.",
+      "message-vv": "Schrijf je in voor onze nieuwsbrief en verneem als eerste de meest recente nieuwtjes!<br><br>Ontvang je graag de laatste info van alle voetbalnieuwtjes en organisaties in jouw provincie? Vul dan hieronder je contactgegevens in en selecteer de onderwerpen waarover je voortaan nieuws wil ontvangen. We voegen je nadien toe aan onze distributielijst.",
+      "email": "Vul hier jouw e-mailadres in.",
+      "privacy-intro": "Door je in te schrijven ga je akkoord met onze",
+      "terms-link": "algemene voorwaarden",
+      "privacy-and": "en",
+      "privacy-link": "privacybeleid",
+      "error": "Er is iets misgelopen. Probeer later opnieuw.",
+      "unavailable": "De inschrijfopties kunnen momenteel niet geladen worden. Probeer later opnieuw.",
+      "send": "Verzenden"
+    },
+    "confirmation-subscription": {
+      "title": "Bevestiging",
+      "message": "Een bevestigingsmail is verstuurd naar {{email}}. Gelieve op de link in de e-mail te klikken om je inschrijving of de aanpassing van jouw voorkeuren te valideren.",
+      "account-title": "Haal meer uit je RBFA-ervaring",
+      "account-message": "Met een RBFA-account maken we jouw ervaring persoonlijker. Deel je voorkeuren en ontvang content, updates en voordelen die beter aansluiten bij wat jij interessant vindt.",
+      "account-cta": "Maak een account"
+    },
+    "verify-subscription": {
+      "title": "Bevestig je inschrijving",
+      "confirming": "Even geduld, we bevestigen je inschrijving.",
+      "confirm": "Bevestig mijn inschrijving",
+      "expired": "Deze bevestigingslink is verlopen. Schrijf je opnieuw in om je inschrijving te bevestigen.",
+      "invalid": "Deze bevestigingslink is ongeldig. Schrijf je opnieuw in om je inschrijving te bevestigen.",
+      "subscribe-again": "Opnieuw inschrijven",
+      "error": "Er is iets misgelopen. Probeer het later opnieuw.",
+      "message": "Je inschrijving is bevestigd. Vanaf nu ontvang je onze communicaties die je hebt gekozen.",
+      "confirmed-title": "Je bent ingeschreven!",
+      "expired-title": "Link verlopen",
+      "invalid-title": "Link ongeldig",
+      "home": "Terug naar de homepagina"
+    }
+  },
+  "paragraph": {
+    "unknown": {
+      "message-1": "Deze quiz is enkel beschikbaar in onze RBFA App. Heb je deze nog niet? Download hem nu gratis in de ",
+      "message-2": "App Store ",
+      "message-3": "of via ",
+      "message-4": "Google Play",
+      "message-5": "Meer informatie over onze app vind je ",
+      "message-6": "hier"
+    },
+    "fsr": {
+      "question1": "Welk thema zoek je?",
+      "question2": "Welk niveau zoek je?",
+      "show-results": "Bekijk de actie",
+      "no-results": "Voor dit thema werd er op dit niveau geen actie gevonden. Heb je zelf een duurzame actie die hieraan linkt? Stuur hem dan door naar <a href=\"mailto:robin.cnops@rbfa.be\">robin.cnops@rbfa.be</a>."
+    },
+    "commissions": {
+      "no-members": "De samenstelling van deze instantie is niet beschikbaar.",
+      "no-reports": "Geen verslagen beschikbaar.",
+      "season": "Seizoen {{start}}-{{end}}",
+      "new": "Nieuw"
+    }
+  },
+  "youth-message": "*Klassementen en/of scores worden bewust niet weergegeven voor deze (vriendschappelijke) competitie/reeks.",
+  "na": "NVT* ",
+  "recaptcha": {
+    "message-1": "Deze site is beveiligd met reCAPTCHA en het ",
+    "message-2": "Privacybeleid",
+    "message-3": " en de ",
+    "message-4": "Servicevoorwaarden",
+    "message-5": " van Google zijn van toepassing."
+  }
+}

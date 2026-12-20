@@ -1,0 +1,631 @@
+[
+ {
+  "url": "https://www.voetbalvlaanderen.be/club/1898/ploeg/383497/overzicht",
+  "status": 200,
+  "type": "document",
+  "content_type": "text/html"
+ },
+ {
+  "url": "https://www.voetbalvlaanderen.be/runtime.f00fc6e733a026ed.js",
+  "status": 200,
+  "type": "script",
+  "content_type": "application/javascript"
+ },
+ {
+  "url": "https://www.voetbalvlaanderen.be/polyfills.480b5d0e1d3f8b5f.js",
+  "status": 200,
+  "type": "script",
+  "content_type": "application/javascript"
+ },
+ {
+  "url": "https://www.google.com/recaptcha/api.js?render=6Le-M2YfAAAAALkNlMEZbXhOxLm0tMBCqqG9MIQd",
+  "status": 200,
+  "type": "script",
+  "content_type": "text/javascript; charset=utf-8"
+ },
+ {
+  "url": "https://www.voetbalvlaanderen.be/styles.284f038e47ccb066.css",
+  "status": 200,
+  "type": "stylesheet",
+  "content_type": "text/css"
+ },
+ {
+  "url": "https://securepubads.g.doubleclick.net/tag/js/gpt.js",
+  "status": 200,
+  "type": "script",
+  "content_type": "text/javascript; charset=UTF-8"
+ },
+ {
+  "url": "https://www.voetbalvlaanderen.be/main.27c0bac17c7a5237.js",
+  "status": 200,
+  "type": "script",
+  "content_type": "application/javascript"
+ },
+ {
+  "url": "https://www.voetbalvlaanderen.be/scripts.ddca43f27ccc55b5.js",
+  "status": 200,
+  "type": "script",
+  "content_type": "application/javascript"
+ },
+ {
+  "url": "https://securepubads.g.doubleclick.net/pagead/managed/dict/m202612100101/gpt",
+  "status": 200,
+  "type": "other",
+  "content_type": "text/plain; charset=UTF-8"
+ },
+ {
+  "url": "https://securepubads.g.doubleclick.net/pagead/managed/js/gpt/m202612100101/pubads_impl.js",
+  "status": 200,
+  "type": "script",
+  "content_type": "text/javascript; charset=UTF-8"
+ },
+ {
+  "url": "https://www.gstatic.com/recaptcha/releases/HzvUlBBhftrPtgXS-eyBM8Au/recaptcha__nl.js",
+  "status": 200,
+  "type": "script",
+  "content_type": "text/javascript"
+ },
+ {
+  "url": "https://securepubads.g.doubleclick.net/pagead/ppub_config?ippd=www.voetbalvlaanderen.be",
+  "status": 200,
+  "type": "fetch",
+  "content_type": "application/json; charset=UTF-8",
+  "method": "GET",
+  "size": 115,
+  "file": "resp_011.json"
+ },
+ {
+  "url": "https://www.google.com/recaptcha/api2/anchor?ar=1&k=6Le-M2YfAAAAALkNlMEZbXhOxLm0tMBCqqG9MIQd&co=aHR0cHM6Ly93d3cudm9ldGJhbHZsYWFuZGVyZW4uYmU6NDQz&hl=nl&v=HzvUlBBhftrPtgXS-eyBM8Au&size=invisible&anchor-ms=20000&execute-ms=30000&ovv=CADq00gF&cb=wd3v7a9htxen",
+  "status": 200,
+  "type": "document",
+  "content_type": "text/html; charset=utf-8"
+ },
+ {
+  "url": "https://www.voetbalvlaanderen.be/come_together_icon.b1e6073f3766a96f.png",
+  "status": 200,
+  "type": "image",
+  "content_type": "image/png"
+ },
+ {
+  "url": "https://www.voetbalvlaanderen.be/Tickets.64d90887084c07de.svg",
+  "status": 200,
+  "type": "image",
+  "content_type": "image/svg+xml"
+ },
+ {
+  "url": "https://www.voetbalvlaanderen.be/1895-black.395f6ee299778d37.png",
+  "status": 200,
+  "type": "image",
+  "content_type": "image/png"
+ },
+ {
+  "url": "https://www.voetbalvlaanderen.be/assets/i18n/nl.json",
+  "status": 200,
+  "type": "xhr",
+  "content_type": "application/json",
+  "method": "GET",
+  "size": 41175,
+  "file": "resp_016.json"
+ },
+ {
+  "url": "https://www.voetbalvlaanderen.be/T-StarPRO-Regular.26f8c6d2e0c39b41.woff2",
+  "status": 200,
+  "type": "font",
+  "content_type": "font/woff2"
+ },
+ {
+  "url": "https://www.voetbalvlaanderen.be/T-StarPRO-Medium.e0fd53cdd3b51bb1.woff2",
+  "status": 200,
+  "type": "font",
+  "content_type": "font/woff2"
+ },
+ {
+  "url": "https://www.voetbalvlaanderen.be/assets/img/logo.svg",
+  "status": 200,
+  "type": "image",
+  "content_type": "image/svg+xml"
+ },
+ {
+  "url": "https://www.voetbalvlaanderen.be/T-StarPRO-Heavy.6d6171875a0d1974.woff2",
+  "status": 200,
+  "type": "font",
+  "content_type": "font/woff2"
+ },
+ {
+  "url": "https://www.gstatic.com/recaptcha/releases/HzvUlBBhftrPtgXS-eyBM8Au/styles__ltr.css",
+  "status": 200,
+  "type": "stylesheet",
+  "content_type": "text/css"
+ },
+ {
+  "url": "https://www.voetbalvlaanderen.be/T-StarPRO-Bold.2cdf87c1071a154e.woff2",
+  "status": 200,
+  "type": "font",
+  "content_type": "font/woff2"
+ },
+ {
+  "url": "https://www.voetbalvlaanderen.be/fa-solid-900.c7e567475aa67128.woff2",
+  "status": 200,
+  "type": "font",
+  "content_type": "font/woff2"
+ },
+ {
+  "url": "https://www.googletagmanager.com/gtm.js?id=GTM-PVTNLXF",
+  "status": 200,
+  "type": "script",
+  "content_type": "application/javascript; charset=UTF-8"
+ },
+ {
+  "url": "https://www.gstatic.com/recaptcha/releases/HzvUlBBhftrPtgXS-eyBM8Au/recaptcha__nl.js",
+  "status": 200,
+  "type": "script",
+  "content_type": "text/javascript"
+ },
+ {
+  "url": "https://api64.ipify.org/?format=json",
+  "status": 200,
+  "type": "xhr",
+  "content_type": "application/json",
+  "method": "GET",
+  "size": 21,
+  "file": "resp_026.json"
+ },
+ {
+  "url": "https://www.gstatic.com/recaptcha/api2/logo_48.png",
+  "status": 200,
+  "type": "image",
+  "content_type": "image/png"
+ },
+ {
+  "url": "https://www.google.com/recaptcha/api2/webworker.js?hl=nl&v=HzvUlBBhftrPtgXS-eyBM8Au",
+  "status": 200,
+  "type": "script",
+  "content_type": "text/javascript; charset=utf-8"
+ },
+ {
+  "url": "https://www.voetbalvlaanderen.be/graphql",
+  "status": 200,
+  "type": "fetch",
+  "content_type": "application/json; charset=utf-8",
+  "method": "POST",
+  "post_data": "{\"operationName\":\"getSearchKeywordsByChannel\",\"variables\":{\"channel\":\"voetbalvlaanderen\",\"language\":\"nl\"},\"extensions\":{\"persistedQuery\":{\"version\":1,\"sha256Hash\":\"b507f565c116ef6ad97ef220e335848c9bc69a10c7129f84089084a079fa7653\"}}}",
+  "size": 111,
+  "file": "resp_029.json"
+ },
+ {
+  "url": "https://www.voetbalvlaanderen.be/graphql",
+  "status": 200,
+  "type": "fetch",
+  "content_type": "application/json; charset=utf-8",
+  "method": "POST",
+  "post_data": "{\"operationName\":\"GetLegalNavigationForChannel\",\"variables\":{\"channel\":\"voetbalvlaanderen\",\"language\":\"nl\"},\"extensions\":{\"persistedQuery\":{\"version\":1,\"sha256Hash\":\"344d0b7124a7db19aced45b003b244001e34d67160b9a0317d4bf47a28dbe395\"}}}",
+  "size": 332,
+  "file": "resp_030.json"
+ },
+ {
+  "url": "https://consent.cookiebot.com/uc.js?cbid=2605b0ba-85f3-4468-a423-ab879ed5e791&implementation=gtm&consentmode-dataredaction=dynamic&culture=undefined&framework=TCFv2.2",
+  "status": 200,
+  "type": "script",
+  "content_type": "application/javascript"
+ },
+ {
+  "url": "https://www.googletagmanager.com/gtag/js?id=G-TE571YZ4VD&cx=c&gtm=4e6cg1",
+  "status": 200,
+  "type": "script",
+  "content_type": "application/javascript; charset=UTF-8"
+ },
+ {
+  "url": "https://www.googletagmanager.com/gtag/js?id=G-9D21ETJG6K&cx=c&gtm=4e6cg1",
+  "status": 200,
+  "type": "script",
+  "content_type": "application/javascript; charset=UTF-8"
+ },
+ {
+  "url": "https://www.gstatic.com/recaptcha/releases/HzvUlBBhftrPtgXS-eyBM8Au/recaptcha__nl.js",
+  "status": 200,
+  "type": "other",
+  "content_type": "text/javascript"
+ },
+ {
+  "url": "https://fonts.gstatic.com/s/roboto/v48/KFO7CnqEu92Fr1ME7kSn66aGLdTylUAMa3yUBA.woff2",
+  "status": 200,
+  "type": "font",
+  "content_type": "font/woff2"
+ },
+ {
+  "url": "https://www.voetbalvlaanderen.be/graphql",
+  "status": 200,
+  "type": "fetch",
+  "content_type": "application/json; charset=utf-8",
+  "method": "POST",
+  "post_data": "{\"operationName\":\"GetTeam\",\"variables\":{\"teamId\":\"383497\",\"language\":\"nl\"},\"extensions\":{\"persistedQuery\":{\"version\":1,\"sha256Hash\":\"e16f98f7985e6b7d6553c8ca60aea3a2b65b6b84dfcabbb02b4ee55261413858\"}}}",
+  "size": 217,
+  "file": "resp_036.json"
+ },
+ {
+  "url": "https://www.voetbalvlaanderen.be/angle-right-medium-grey.c50ae8e16f24a580.svg",
+  "status": 200,
+  "type": "image",
+  "content_type": "image/svg+xml"
+ },
+ {
+  "url": "https://www.voetbalvlaanderen.be/corner.ee3f83a6709bd30d.svg",
+  "status": 200,
+  "type": "image",
+  "content_type": "image/svg+xml"
+ },
+ {
+  "url": "https://www.voetbalvlaanderen.be/Trim-SemiBold.7c86c38f2afcf8d4.woff2",
+  "status": 200,
+  "type": "font",
+  "content_type": "font/woff2"
+ },
+ {
+  "url": "https://www.voetbalvlaanderen.be/graphql",
+  "status": 200,
+  "type": "fetch",
+  "content_type": "application/json; charset=utf-8",
+  "method": "POST",
+  "post_data": "{\"operationName\":\"GetLocation\",\"variables\":{\"ip\":\"20.29.38.111\"},\"extensions\":{\"persistedQuery\":{\"version\":1,\"sha256Hash\":\"37fd10714b0e6b93ae6e326667c8e473dc7af220d3881b74b8f82b37c04ccd6c\"}}}",
+  "size": 71,
+  "file": "resp_040.json"
+ },
+ {
+  "url": "https://consent.cookiebot.com/Framework/IAB/consent-sdk-2.3.js",
+  "status": 200,
+  "type": "script",
+  "content_type": "application/javascript"
+ },
+ {
+  "url": "https://consentcdn.cookiebot.com/sdk/bc-v5.min.html",
+  "status": 200,
+  "type": "document",
+  "content_type": "text/html"
+ },
+ {
+  "url": "https://consentcdn.cookiebot.com/consentconfig/2605b0ba-85f3-4468-a423-ab879ed5e791/settings.json",
+  "status": 200,
+  "type": "xhr",
+  "content_type": "application/json",
+  "method": "GET",
+  "size": 630,
+  "file": "resp_043.json"
+ },
+ {
+  "url": "https://www.google-analytics.com/g/collect?v=2&tid=G-TE571YZ4VD&gtm=45je6cg1v9102269641za20gzb79491186zd79491186xf1&_p=1797776491042&gcs=G100&gcd=13p3p3p3p5l1&npa=1&dma_cps=-&dma=0&tcfd=10000&gdid=dMWZhNz&_eu=EEAAACAC&ae=a&cid=536845808.1797776492&frm=0&ibt=1&ir=1&ngs=1&pscdl=denied&rcb=6&sr=1280x1800&uaa=x86&uab=64&uafvl=HeadlessChrome%3B161.0.8219.4%7CChromium%3B161.0.8219.4%7CNot%253BA%253DBrand%3B24.0.0.0&uam=&uamb=0&uap=Linux&uapv=&uaw=0&ul=nl-be&_s=1&tag_exp=115616985~115938465~115938469~120213116~120385423~125040403~125040411&sid=1797776491&sct=1&seg=0&dl=https%3A%2F%2Fwww.voetbalvlaanderen.be%2Fclub%2F1898%2Fploeg%2F383497%2Foverzicht&dt=U17%20B%20-%20K.F.C.%20PULLE%20%7C%20Voetbal%20Vlaanderen&_tu=CA&en=scroll&_fv=1&_nsi=1&_ss=1&epn.percent_scrolled=90&tfd=1485",
+  "status": 204,
+  "type": "fetch",
+  "content_type": "text/plain",
+  "method": "POST"
+ },
+ {
+  "url": "https://www.google-analytics.com/g/collect?v=2&tid=G-9D21ETJG6K&gtm=45je6cg1v896075559za20gzb79491186zd79491186xf1&_p=1797776491042&gcs=G100&gcd=13p3p3p3p5l1&npa=1&dma_cps=-&dma=0&tcfd=10000&gdid=dMWZhNz&_eu=AEAAAGAC&ae=a&cid=536845808.1797776492&frm=0&pscdl=denied&rcb=17&sr=1280x1800&uaa=x86&uab=64&uafvl=HeadlessChrome%3B161.0.8219.4%7CChromium%3B161.0.8219.4%7CNot%253BA%253DBrand%3B24.0.0.0&uam=&uamb=0&uap=Linux&uapv=&uaw=0&ul=nl-be&gaf=2&_s=1&tag_exp=115938465~115938469~120213116~120385422~124896444~125040403~125040411&sid=1797776491&sct=1&seg=0&dl=https%3A%2F%2Fwww.voetbalvlaanderen.be%2Fclub%2F1898%2Fploeg%2F383497%2Foverzicht&dt=U17%20B%20-%20K.F.C.%20PULLE%20%7C%20Voetbal%20Vlaanderen&_tu=CA&en=scroll&_fv=1&_ss=1&epn.percent_scrolled=90&tfd=1528",
+  "status": 204,
+  "type": "fetch",
+  "content_type": "text/plain",
+  "method": "POST"
+ },
+ {
+  "url": "https://www.voetbalvlaanderen.be/graphql",
+  "status": 200,
+  "type": "fetch",
+  "content_type": "application/json; charset=utf-8",
+  "method": "POST",
+  "post_data": "{\"operationName\":\"getSponsors\",\"variables\":{\"channel\":\"voetbalvlaanderen\",\"language\":\"nl\",\"location\":\"US\"},\"extensions\":{\"persistedQuery\":{\"version\":1,\"sha256Hash\":\"504bc973987d7945333e021ef43e7bcb72bb64d29c97ab93756eb013331b4347\"}}}",
+  "size": 4840,
+  "file": "resp_046.json"
+ },
+ {
+  "url": "https://www.voetbalvlaanderen.be/graphql",
+  "status": 200,
+  "type": "fetch",
+  "content_type": "application/json; charset=utf-8",
+  "method": "POST",
+  "post_data": "{\"operationName\":\"getClub\",\"variables\":{\"clubId\":\"1898\",\"language\":\"nl\"},\"extensions\":{\"persistedQuery\":{\"version\":1,\"sha256Hash\":\"7ed5bdc56f409cf311f9794cc49ec466a45b40b795036f7af16fb2b8bca3cf7b\"}}}",
+  "size": 226,
+  "file": "resp_047.json"
+ },
+ {
+  "url": "https://www.voetbalvlaanderen.be/graphql",
+  "status": 200,
+  "type": "fetch",
+  "content_type": "application/json; charset=utf-8",
+  "method": "POST",
+  "post_data": "{\"operationName\":\"GetNavigationForChannel\",\"variables\":{\"channel\":\"voetbalvlaanderen\",\"language\":\"nl\",\"location\":\"US\"},\"extensions\":{\"persistedQuery\":{\"version\":1,\"sha256Hash\":\"1fa49763668949e72044936b8f7e2fc2bd3de4ce2364f36fbe8e5c2b58c552ec\"}}}",
+  "size": 25430,
+  "file": "resp_048.json"
+ },
+ {
+  "url": "https://www.voetbalvlaanderen.be/graphql",
+  "status": 200,
+  "type": "fetch",
+  "content_type": "application/json; charset=utf-8",
+  "method": "POST",
+  "post_data": "{\"operationName\":\"GetUpcomingMatch\",\"variables\":{\"teamId\":\"383497\",\"language\":\"nl\"},\"extensions\":{\"persistedQuery\":{\"version\":1,\"sha256Hash\":\"7e0aa25b6dbe45cede5f1a16320b091be9078a7b9d8cb9cb1402fc35292696fb\"}}}",
+  "size": 32,
+  "file": "resp_049.json"
+ },
+ {
+  "url": "https://www.voetbalvlaanderen.be/graphql",
+  "status": 200,
+  "type": "fetch",
+  "content_type": "application/json; charset=utf-8",
+  "method": "POST",
+  "post_data": "{\"operationName\":\"GetLastPlayedMatch\",\"variables\":{\"teamId\":\"383497\",\"language\":\"nl\"},\"extensions\":{\"persistedQuery\":{\"version\":1,\"sha256Hash\":\"93897f7b5497e607536dfd4f3fd39d5cb7e8dc1f76abac6e9ce41ad3cfdf6c91\"}}}",
+  "size": 874,
+  "file": "resp_050.json"
+ },
+ {
+  "url": "https://consent.cookiebot.com/2605b0ba-85f3-4468-a423-ab879ed5e791/cc.js?renew=false&referer=www.voetbalvlaanderen.be&dnt=false&init=false&culture=undefined&framework=TCFv2.4",
+  "status": 200,
+  "type": "script",
+  "content_type": "application/x-javascript; charset=utf-8"
+ },
+ {
+  "url": "https://belgianfootball.s3.eu-central-1.amazonaws.com/s3fs-public/rbfa/img/logos/clubs/05173.jpg",
+  "status": 200,
+  "type": "image",
+  "content_type": "image/jpeg"
+ },
+ {
+  "url": "https://www.voetbalvlaanderen.be/graphql",
+  "status": 200,
+  "type": "fetch",
+  "content_type": "application/json; charset=utf-8",
+  "method": "POST",
+  "post_data": "{\"operationName\":\"getSeriesAndRankingsQuery\",\"variables\":{\"teamId\":\"383497\",\"language\":\"nl\"},\"extensions\":{\"persistedQuery\":{\"version\":1,\"sha256Hash\":\"18a00fb0be3d9ac68294cba3c1542b0f48e52a1de5e792a158557f4ce78b9cf1\"}}}",
+  "size": 3360,
+  "file": "resp_053.json"
+ },
+ {
+  "url": "https://belgianfootball.s3.eu-central-1.amazonaws.com/s3fs-public/rbfa/img/logos/clubs/02618.jpg",
+  "status": 200,
+  "type": "image",
+  "content_type": "image/jpeg"
+ },
+ {
+  "url": "https://belgianfootball.s3.eu-central-1.amazonaws.com/s3fs-public/rbfa/img/logos/clubs/05360.jpg",
+  "status": 200,
+  "type": "image",
+  "content_type": "image/jpeg"
+ },
+ {
+  "url": "https://belgianfootball.s3.eu-central-1.amazonaws.com/s3fs-public/js/RBFAads.min.js",
+  "status": 200,
+  "type": "script",
+  "content_type": "application/javascript"
+ },
+ {
+  "url": "https://www.voetbalvlaanderen.be/graphql",
+  "status": 200,
+  "type": "fetch",
+  "content_type": "application/json; charset=utf-8",
+  "method": "POST",
+  "post_data": "{\"operationName\":\"getClubInfo\",\"variables\":{\"clubId\":\"1898\",\"language\":\"nl\"},\"extensions\":{\"persistedQuery\":{\"version\":1,\"sha256Hash\":\"b98f232fe0bb151bdca8d94a36f6c0808e1efa928ace63c26bbc153380c3d1a0\"}}}",
+  "size": 1795,
+  "file": "resp_057.json"
+ },
+ {
+  "url": "https://www.voetbalvlaanderen.be/assets/i18n/nl.json",
+  "status": 200,
+  "type": "xhr",
+  "content_type": "application/json",
+  "method": "GET",
+  "size": 41175,
+  "file": "resp_058.json"
+ },
+ {
+  "url": "https://belgianfootball.s3.eu-central-1.amazonaws.com/s3fs-public/rbfa/img/logos/clubs/00402.jpg",
+  "status": 200,
+  "type": "image",
+  "content_type": "image/jpeg"
+ },
+ {
+  "url": "https://www.google-analytics.com/analytics.js",
+  "status": 200,
+  "type": "script",
+  "content_type": "text/javascript"
+ },
+ {
+  "url": "https://belgianfootball.s3.eu-central-1.amazonaws.com/s3fs-public/rbfa/img/logos/clubs/00380.jpg",
+  "status": 200,
+  "type": "image",
+  "content_type": "image/jpeg"
+ },
+ {
+  "url": "https://belgianfootball.s3.eu-central-1.amazonaws.com/s3fs-public/rbfa/img/logos/clubs/00683.jpg",
+  "status": 200,
+  "type": "image",
+  "content_type": "image/jpeg"
+ },
+ {
+  "url": "https://belgianfootball.s3.eu-central-1.amazonaws.com/s3fs-public/rbfa/img/logos/clubs/09572.jpg",
+  "status": 200,
+  "type": "image",
+  "content_type": "image/jpeg"
+ },
+ {
+  "url": "https://belgianfootball.s3.eu-central-1.amazonaws.com/s3fs-public/rbfa/img/logos/clubs/01640.jpg",
+  "status": 200,
+  "type": "image",
+  "content_type": "image/jpeg"
+ },
+ {
+  "note": "eerste pagina",
+  "status": 200
+ },
+ {
+  "url": "https://cm.g.doubleclick.net/partnerpixels?gdpr=0&us_privacy=1---&url=https%3A%2F%2Fwww.voetbalvlaanderen.be%2Fclub%2F1898%2Fploeg%2F383497%2Foverzicht",
+  "status": 200,
+  "type": "document",
+  "content_type": "text/html; charset=UTF-8"
+ },
+ {
+  "url": "https://ep1.adtrafficquality.google/getconfig/sodar?sv=200&tid=gpt&tv=m202612100101&st=env&sjk=6283829252395135",
+  "status": 200,
+  "type": "xhr",
+  "content_type": "application/json; charset=UTF-8",
+  "method": "GET",
+  "size": 18658,
+  "file": "resp_067.json"
+ },
+ {
+  "url": "https://cb0bd49293973166d519a6139a11a347.safeframe.googlesyndication.com/safeframe/1-0-46/html/container.html",
+  "status": 200,
+  "type": "document",
+  "content_type": "text/html"
+ },
+ {
+  "url": "https://securepubads.g.doubleclick.net/gampad/ads?pvsid=6283829252395135&correlator=2970753846482197&eid=122881581%2C31065645%2C31084739%2C31087491&etm=170&output=ldjh&gdfp_req=1&vrg=202612100101&ptt=17&impl=fifs&gdpr=0&us_privacy=1---&iu_parts=22273444627%2Cvoetbalvlaanderen%2Cclub&enc_prev_ius=%2F0%2F1%2F2&prev_iu_szs=320x50%7C300x50&ifi=1&didk=1149322304&dids=leaderboard1&adfs=1366777931&sfv=1-0-46&sc=1&lrm=100&cookie_enabled=1&abxe=1&dt=1797776493666&lmt=1795423057&adxs=334&adys=57&biw=1280&bih=1800&scr_x=0&scr_y=0&btvi=0&ucis=1&oid=2&u_his=2&u_h=1800&u_w=1280&u_ah=1800&u_aw=1280&u_cd=24&u_sd=1&dmc=16&bc=31&nvt=1&uach=WyJMaW51eCIsIiIsIng4NiIsIiIsIjE2MS4wLjgyMTkuNCIsbnVsbCwwLG51bGwsIjY0IixbWyJIZWFkbGVzc0Nocm9tZSIsIjE2MS4wLjgyMTkuNCJdLFsiQ2hyb21pdW0iLCIxNjEuMC44MjE5LjQiXSxbIk5vdDtBPUJyYW5kIiwiMjQuMC4wLjAiXV0sMF0.&uas=3&url=https%3A%2F%2Fwww.voetbalvlaanderen.be%2Fclub%2F1898%2Fploeg%2F383497%2Foverzicht&vis=1&psz=146x-1&msz=352x-1&fws=644&ohw=1280&dlt=1797776491038&idt=272&cust_params=Subpage%3D1898%253Bploeg%253B383497%253Boverzicht&adks=2300063023&frm=20&cpu=2&eoidce=1&pgls=CAo.",
+  "status": 200,
+  "type": "fetch",
+  "content_type": "text/plain; charset=UTF-8",
+  "method": "GET"
+ },
+ {
+  "url": "https://consent.cookiebot.com/logconsent.ashx?action=accept&nocache=1797776493637&dnt=false&method=strict&clp=true&cls=true&clm=true&cbid=2605b0ba-85f3-4468-a423-ab879ed5e791&iab2=&gacm=&cbt=leveloptin&hasdata=true&usercountry=US-19&referer=https%3A%2F%2Fwww.voetbalvlaanderen.be&rc=false",
+  "status": 200,
+  "type": "script",
+  "content_type": "application/x-javascript"
+ },
+ {
+  "url": "https://www.google-analytics.com/j/collect?v=1&_v=j102&a=1490471035&t=pageview&_s=1&dl=https%3A%2F%2Fwww.voetbalvlaanderen.be%2Fclub%2F1898%2Fploeg%2F383497%2Foverzicht&ul=nl-be&dt=U17%20B%20-%20K.F.C.%20PULLE%20%7C%20Voetbal%20Vlaanderen&sr=1280x1800&vp=1280x1800&_u=6CjACEABBAAAACAEKk~&cid=536845808.1797776492&tid=UA-122172788-3&_gid=2143253629.1797776494&_slc=1&gtm=45He6cg1n81PVTNLXFv79491186za200zd79491186xf1&cg1=nl&cg2=Club&cd1=nl&cd2=Club&cd3=1898&cd5=Team&cd7=K.F.C.%20PULLE&cd8=U17%20B&cd10=05173&cd11=VFV&cd12=383497&gcs=G111&gcd=13r3r3r3r5l1&dma=0&tcfd=12650&tag_exp=115938465~115938469~120385423~125040403~125040411&gcu=1&sst.gcut=2&z=1390874575",
+  "status": 200,
+  "type": "xhr",
+  "content_type": "text/plain",
+  "method": "POST"
+ },
+ {
+  "url": "https://www.google-analytics.com/j/collect?v=1&_v=j102&a=1490471035&t=pageview&_s=1&dl=https%3A%2F%2Fwww.voetbalvlaanderen.be%2Fclub%2F1898%2Fploeg%2F383497%2Foverzicht&ul=nl-be&dt=U17%20B%20-%20K.F.C.%20PULLE%20%7C%20Voetbal%20Vlaanderen&sr=1280x1800&vp=1280x1800&_u=6CjACEABBAAAACAEKk~&cid=536845808.1797776492&tid=UA-122172788-8&_gid=2143253629.1797776494&_slc=1&gtm=45He6cg1n81PVTNLXFv79491186za200zd79491186xf1&cg1=nl&cg2=Club&cd1=nl&cd2=Club&cd3=1898&cd5=Team&cd7=K.F.C.%20PULLE&cd8=U17%20B&cd10=05173&cd11=VFV&cd12=383497&gcs=G111&gcd=13r3r3r3r5l1&dma=0&tcfd=12650&tag_exp=115938465~115938469~120385423~125040403~125040411&gcu=1&sst.gcut=2&z=1051631342",
+  "status": 200,
+  "type": "xhr",
+  "content_type": "text/plain",
+  "method": "POST"
+ },
+ {
+  "url": "https://ep2.adtrafficquality.google/sodar/sodar2.js",
+  "status": 200,
+  "type": "script",
+  "content_type": "text/javascript"
+ },
+ {
+  "url": "https://www.google-analytics.com/g/collect?v=2&tid=G-TE571YZ4VD&gtm=45je6cg1v9102269641z879491186za20gzb79491186zd79491186xf1&_p=1797776491042&gcs=G100&gcd=13q3p3q3q5l1&npa=1&dma_cps=-&dma=0&tcfd=12650&gdid=dMWZhNz&_eu=EAAAAAAC&cid=536845808.1797776492&frm=0&ir=1&ngs=1&pscdl=denied&rcb=6&sr=1280x1800&uaa=x86&uab=64&uafvl=HeadlessChrome%3B161.0.8219.4%7CChromium%3B161.0.8219.4%7CNot%253BA%253DBrand%3B24.0.0.0&uam=&uamb=0&uap=Linux&uapv=&uaw=0&ul=nl-be&tag_exp=115616985~115938465~115938469~120213116~120385423~125040403~125040411&dt=U17%20B%20-%20K.F.C.%20PULLE%20%7C%20Voetbal%20Vlaanderen&sid=1797776491&sct=1&seg=1&dl=https%3A%2F%2Fwww.voetbalvlaanderen.be%2Fclub%2F1898%2Fploeg%2F383497%2Foverzicht&_tu=CA&_s=2&tfd=3447",
+  "status": 204,
+  "type": "fetch",
+  "content_type": "text/plain",
+  "method": "POST",
+  "post_data": "en=page_view&ep.page_url=https%3A%2F%2Fwww.voetbalvlaanderen.be%2Fclub%2F1898%2Fploeg%2F383497%2Foverzicht&ep.page_language=nl&_et=544\r\nen=team_details_viewed&ep.page_url=https%3A%2F%2Fwww.voetbalvlaanderen.be%2Fclub%2F1898%2Fploeg%2F383497%2Foverzicht&ep.page_language=nl&ep.team_id=383497&ep.team_name=U17%20B&ep.club_id=1898&ep.club_name=K.F.C.%20PULLE&ep.club_discipline=football&ep.details_type=overview"
+ },
+ {
+  "url": "https://www.google-analytics.com/g/collect?v=2&tid=G-9D21ETJG6K&gtm=45je6cg1v896075559z879491186za20gzb79491186zd79491186xf1&_p=1797776491042&gcs=G100&gcd=13q3p3q3q5l1&npa=1&dma_cps=-&dma=0&tcfd=12650&gdid=dMWZhNz&_eu=AAAAAEAC&cid=536845808.1797776492&frm=0&pscdl=denied&rcb=17&sr=1280x1800&uaa=x86&uab=64&uafvl=HeadlessChrome%3B161.0.8219.4%7CChromium%3B161.0.8219.4%7CNot%253BA%253DBrand%3B24.0.0.0&uam=&uamb=0&uap=Linux&uapv=&uaw=0&ul=nl-be&tag_exp=115938465~115938469~120213116~120385422~124896444~125040403~125040411&dt=U17%20B%20-%20K.F.C.%20PULLE%20%7C%20Voetbal%20Vlaanderen&sid=1797776491&sct=1&seg=1&dl=https%3A%2F%2Fwww.voetbalvlaanderen.be%2Fclub%2F1898%2Fploeg%2F383497%2Foverzicht&_tu=CA&_s=2&tfd=3453",
+  "status": 204,
+  "type": "fetch",
+  "content_type": "text/plain",
+  "method": "POST",
+  "post_data": "en=page_view&ep.page_url=https%3A%2F%2Fwww.voetbalvlaanderen.be%2Fclub%2F1898%2Fploeg%2F383497%2Foverzicht&ep.page_language=nl&_et=504\r\nen=team_details_viewed&ep.page_url=https%3A%2F%2Fwww.voetbalvlaanderen.be%2Fclub%2F1898%2Fploeg%2F383497%2Foverzicht&ep.page_language=nl&ep.team_id=383497&ep.team_name=U17%20B&ep.club_id=1898&ep.club_name=K.F.C.%20PULLE&ep.club_discipline=football&ep.details_type=overview&_et=1"
+ },
+ {
+  "url": "https://ep2.adtrafficquality.google/sodar/sodar2/257/runner.html",
+  "status": 200,
+  "type": "document",
+  "content_type": "text/html"
+ },
+ {
+  "url": "https://consentcdn.cookiebot.com/consentconfig/2605b0ba-85f3-4468-a423-ab879ed5e791/state.js",
+  "status": 200,
+  "type": "script",
+  "content_type": "application/x-javascript"
+ },
+ {
+  "url": "https://www.google.com/recaptcha/api2/aframe",
+  "status": 200,
+  "type": "document",
+  "content_type": "text/html; charset=utf-8"
+ },
+ {
+  "url": "https://consent.cookiebot.com/Scripts/widgetIcon.min.js",
+  "status": 200,
+  "type": "script",
+  "content_type": "application/javascript"
+ },
+ {
+  "url": "https://pagead2.googlesyndication.com/bg/Sg1BA7nbZQSh0fCg1eXWkNN7tkydgRlHZ6OeIf315eA.js",
+  "status": 200,
+  "type": "script",
+  "content_type": "text/javascript"
+ },
+ {
+  "url": "https://pagead2.googlesyndication.com/pagead/sodar?id=sodar2&v=257&li=gpt_m202612100101&jk=6283829252395135&rc=null",
+  "status": 204,
+  "type": "image",
+  "content_type": "image/"
+ },
+ {
+  "url": "https://www.google-analytics.com/g/collect?v=2&tid=G-TE571YZ4VD&gtm=45je6cg1v9102269641za20gzb79491186zd79491186xf1&_p=1797776491042&gcs=G111&gcu=1&gcd=13r3r3r3r5l1&npa=0&dma=0&tcfd=12650&gdid=dMWZhNz&_eu=EAAAAAQC&cid=536845808.1797776492&frm=0&gcut=3&ir=1&ngs=1&pscdl=noapi&rcb=6&sr=1280x1800&uaa=x86&uab=64&uafvl=HeadlessChrome%3B161.0.8219.4%7CChromium%3B161.0.8219.4%7CNot%253BA%253DBrand%3B24.0.0.0&uam=&uamb=0&uap=Linux&uapv=&uaw=0&ul=nl-be&_s=3&tag_exp=115616985~115938465~115938469~120213116~120385423~125040403~125040411&sid=1797776491&sct=1&seg=1&dl=https%3A%2F%2Fwww.voetbalvlaanderen.be%2Fclub%2F1898%2Fploeg%2F383497%2Foverzicht&dt=U17%20B%20-%20K.F.C.%20PULLE%20%7C%20Voetbal%20Vlaanderen&_tu=CA&en=user_engagement&ep.ga_temp_client_id=536845808.1797776492&_et=1416&tfd=3599",
+  "status": 204,
+  "type": "fetch",
+  "content_type": "text/plain",
+  "method": "POST"
+ },
+ {
+  "url": "https://www.google-analytics.com/g/collect?v=2&tid=G-9D21ETJG6K&gtm=45je6cg1v896075559za20gzb79491186zd79491186xf1&_p=1797776491042&gcs=G111&gcu=1&gcd=13r3r3r3r5l1&npa=0&dma=0&tcfd=12650&gdid=dMWZhNz&_eu=AAAAAEQC&cid=536845808.1797776492&frm=0&gcut=3&pscdl=noapi&rcb=17&sr=1280x1800&uaa=x86&uab=64&uafvl=HeadlessChrome%3B161.0.8219.4%7CChromium%3B161.0.8219.4%7CNot%253BA%253DBrand%3B24.0.0.0&uam=&uamb=0&uap=Linux&uapv=&uaw=0&ul=nl-be&_s=3&tag_exp=115938465~115938469~120213116~120385422~124896444~125040403~125040411&sid=1797776491&sct=1&seg=1&dl=https%3A%2F%2Fwww.voetbalvlaanderen.be%2Fclub%2F1898%2Fploeg%2F383497%2Foverzicht&dt=U17%20B%20-%20K.F.C.%20PULLE%20%7C%20Voetbal%20Vlaanderen&_tu=CA&en=user_engagement&ep.ga_temp_client_id=536845808.1797776492&_et=1418&tfd=3603",
+  "status": 204,
+  "type": "fetch",
+  "content_type": "text/plain",
+  "method": "POST"
+ },
+ {
+  "url": "https://ep2.adtrafficquality.google/generate_204?fpgELw",
+  "status": 204,
+  "type": "image",
+  "content_type": ""
+ },
+ {
+  "url": "https://ep1.adtrafficquality.google/pagead/sodar?id=sodar2&v=257&t=2&li=gpt_m202612100101&jk=6283829252395135&bg=!trWltdfNAAa5OKtymTg7AEcBoN0kLc-HEylaYrSiHcasDENUwg2z9fM-pjM-Dh41WNaVJn4PQlgzaMygmC-vSN55dh9RExh7NWqqcxtC7GvKWYNLoG2AQgIAAABmUgAAAANoAQd-ADbqc1ELX2RgMPEWJSuMnwOM0mApf9zPQczyi_Om_6YhUI2C5yW5zGa6B6WIm2D25nLabUdOQSOZAqcZHoOidGB_F_Lf5__YfoAzhw_4v2IzGZ9jF6LXpIb7FiQtfczZcnScTi8G6oVYzBHlU9kWe-OUR0gw4VUT-KQYXL7Pw8SKSP67qIhaS01K_SjxVialxcsfyHt3FJpJ8WqZfgmmWWDDapLdsE8IFem2XmHuUfqXwozK55RpTwgKg6FCknYChDKtStFWEoUkdMilDR0mALwzLIllOQpWcceJ_PPeyHi9l63Zm4hp4k95SC7VF1Q5RyuZ2oFbvtrJRDYomoLiuxw-Hqygb1bwrPi09E3SP3tTyfPnto0eEm9VGTtlr_RQe2cyuPwe618gs4QJGgl-BkusjAK5DdxYeseb667FxKxEm3L-YSWi3xg2NjeK8Jdy9YrFx36e-s3a8DGuOeaYMxUKWQgWTueiG911UPZWs0MaX9P6KgtGYt8R_hOPE8T4PeZj1U3iXrSCXSff9Ib5s2nHnC-ISZHidBY42tZMB-_dsb2Sk5RNKodObFy_Z261QD_dz8uM847Td1ZiiXzrt17RnxAImDRhOsBLHJ2rdXr3_dnJxhesjF0-TkVD5bzG2bTsa_RVZ4mSrZm5YKB8rQGlukfuXw0u6oEX-wemY1-ivGqLebH88xm3CijTrmildN18oZwPO94LIsqxeJVFwWK_9HTtbww-GcKiFDu83aSKm8yD09w9-ZarPaTWVBr6Dc7EK4fLCVA1_j5FvdLOHT9sqZ4fYK-GT7FOLqqPS0doj-W86b4OJoc7CMR-t56BBkO8vVBXO88OJ8Ut8TTKeLo82lan3l_1_0Z1WF9zl-hRjEKLxAFREC79XnCaZAmDCVLvmqKJDfqWzqxh0nHy_Bee6o5GZp8MJ7cNHturg4uLyn9TYLXpDD0jxh9pZj_wVlhjYPqmcAnNtf3dS-4JNIbc",
+  "status": 204,
+  "type": "image",
+  "content_type": "image/"
+ },
+ {
+  "url": "https://www.voetbalvlaanderen.be/assets/img/icons/search.svg",
+  "status": 200,
+  "type": "image",
+  "content_type": "image/svg+xml"
+ },
+ {
+  "url": "https://www.voetbalvlaanderen.be/assets/img/icons/HamburgerMenu.svg",
+  "status": 200,
+  "type": "image",
+  "content_type": "image/svg+xml"
+ },
+ {
+  "url": "https://www.voetbalvlaanderen.be/assets/img/divider-vv.svg",
+  "status": 200,
+  "type": "image",
+  "content_type": "image/svg+xml"
+ },
+ {
+  "url": "https://www.voetbalvlaanderen.be/assets/img/icons/icon-sidebar-menu.svg",
+  "status": 200,
+  "type": "image",
+  "content_type": "image/svg+xml"
+ },
+ {
+  "url": "https://www.google-analytics.com/g/collect?v=2&tid=G-TE571YZ4VD&gtm=45je6cg1v9102269641z879491186za20gzb79491186zd79491186xf1&_p=1797776491042&gcs=G111&gcd=13r3r3r3r5l1&npa=0&dma=0&tcfd=12650&gdid=dMWZhNz&_eu=EAAAAAQC&cid=536845808.1797776492&frm=0&ir=1&ngs=1&pscdl=noapi&rcb=6&sr=1280x1800&uaa=x86&uab=64&uafvl=HeadlessChrome%3B161.0.8219.4%7CChromium%3B161.0.8219.4%7CNot%253BA%253DBrand%3B24.0.0.0&uam=&uamb=0&uap=Linux&uapv=&uaw=0&ul=nl-be&_s=4&tag_exp=115616985~115938465~115938469~120213116~120385423~125040403~125040411&dt=U17%20B%20-%20K.F.C.%20PULLE%20%7C%20Voetbal%20Vlaanderen&sid=1797776491&sct=1&seg=1&dl=https%3A%2F%2Fwww.voetbalvlaanderen.be%2Fclub%2F1898%2Fploeg%2F383497%2Foverzicht&_tu=CA&en=page_view&ep.page_url=https%3A%2F%2Fwww.voetbalvlaanderen.be%2Fclub%2F1898%2Fploeg%2F383497%2Foverzicht&ep.page_language=nl&_et=151&tfd=8628",
+  "status": 204,
+  "type": "fetch",
+  "content_type": "text/plain",
+  "method": "POST"
+ },
+ {
+  "url": "https://www.google-analytics.com/g/collect?v=2&tid=G-9D21ETJG6K&gtm=45je6cg1v896075559z879491186za20gzb79491186zd79491186xf1&_p=1797776491042&gcs=G111&gcd=13r3r3r3r5l1&npa=0&dma=0&tcfd=12650&gdid=dMWZhNz&_eu=AAAAAEQC&cid=536845808.1797776492&frm=0&pscdl=noapi&rcb=17&sr=1280x1800&uaa=x86&uab=64&uafvl=HeadlessChrome%3B161.0.8219.4%7CChromium%3B161.0.8219.4%7CNot%253BA%253DBrand%3B24.0.0.0&uam=&uamb=0&uap=Linux&uapv=&uaw=0&ul=nl-be&_s=4&tag_exp=115938465~115938469~120213116~120385422~124896444~125040403~125040411&dt=U17%20B%20-%20K.F.C.%20PULLE%20%7C%20Voetbal%20Vlaanderen&sid=1797776491&sct=1&seg=1&dl=https%3A%2F%2Fwww.voetbalvlaanderen.be%2Fclub%2F1898%2Fploeg%2F383497%2Foverzicht&_tu=CA&en=page_view&ep.page_url=https%3A%2F%2Fwww.voetbalvlaanderen.be%2Fclub%2F1898%2Fploeg%2F383497%2Foverzicht&ep.page_language=nl&_et=149&tfd=8629",
+  "status": 204,
+  "type": "fetch",
+  "content_type": "text/plain",
+  "method": "POST"
+ },
+ {
+  "note": "gevonden tabbladen",
+  "labels": []
+ }
+]
