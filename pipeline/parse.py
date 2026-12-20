@@ -1,6 +1,6 @@
 """Zet ruwe API-antwoorden om naar eenvoudige, gecontroleerde structuren. Verzint niets."""
 
-KNOWN_STATES = {"finished": "gespeeld", "planned": "gepland"}
+KNOWN_STATES = {"finished": "gespeeld", "planned": "gepland", "postponed": "uitgesteld"}
 
 def parse_calendar(data):
     """data = antwoord van GetTeamCalendar ('data'-deel). Geeft (matches, warnings)."""
@@ -25,6 +25,7 @@ def parse_calendar(data):
             "home_goals": hg if status == "gespeeld" else None,
             "away_goals": ag if status == "gespeeld" else None,
             "age_group": m.get("ageGroup"),
+            "outcome_raw": o if status == "onbekend" else None,   # ruwe uitslag bewaren bij forfait e.d.
         })
     return out, warnings
 
