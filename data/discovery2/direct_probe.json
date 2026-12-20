@@ -1,0 +1,10 @@
+{
+ "pulle_u17": {
+  "status": 200,
+  "start": "{\"data\":{\"teamSeriesAndRankings\":{\"series\":[{\"name\":\"Gewestelijk U17 BM\",\"serieId\":\"CHP_135871\",\"__typename\":\"TeamSeries\"}],\"rankings\":[{\"id\":\"CHP_135871\",\"name\":\"Voetbal : Voetbal Vlaanderen - Gewestelijk U17 BM\",\"visibility\":{\"showRanking\":true,\"showFairplay\":true,\"__typename\":\"Visibility\"},\"ranki"
+ },
+ "pulderbos": {
+  "status": 200,
+  "start": "{\"data\":{\"teamSeriesAndRankings\":{\"series\":[{\"name\":\"2-Gewestelijk U17 BJ\",\"serieId\":\"CHP_134798\",\"__typename\":\"TeamSeries\"}],\"rankings\":null,\"__typename\":\"TeamSeriesRankings\"}}}\n"
+ }
+}

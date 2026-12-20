@@ -1,0 +1,132 @@
+[
+ {
+  "op": "GetLegalNavigationForChannel",
+  "variables": {
+   "channel": "voetbalvlaanderen",
+   "language": "nl"
+  },
+  "hash": "344d0b7124a7db19aced45b003b244001e34d67160b9a0317d4bf47a28dbe395",
+  "step": "start",
+  "file": "gql_000_GetLegalNavigationForChannel.json"
+ },
+ {
+  "op": "getSearchKeywordsByChannel",
+  "variables": {
+   "channel": "voetbalvlaanderen",
+   "language": "nl"
+  },
+  "hash": "b507f565c116ef6ad97ef220e335848c9bc69a10c7129f84089084a079fa7653",
+  "step": "start",
+  "file": "gql_000_getSearchKeywordsByChannel.json"
+ },
+ {
+  "op": "GetTeam",
+  "variables": {
+   "teamId": "383497",
+   "language": "nl"
+  },
+  "hash": "e16f98f7985e6b7d6553c8ca60aea3a2b65b6b84dfcabbb02b4ee55261413858",
+  "step": "start",
+  "file": "gql_002_GetTeam.json"
+ },
+ {
+  "op": "GetLocation",
+  "variables": {
+   "ip": "52.230.165.16"
+  },
+  "hash": "37fd10714b0e6b93ae6e326667c8e473dc7af220d3881b74b8f82b37c04ccd6c",
+  "step": "start",
+  "file": "gql_002_GetLocation.json"
+ },
+ {
+  "op": "getClub",
+  "variables": {
+   "clubId": "1898",
+   "language": "nl"
+  },
+  "hash": "7ed5bdc56f409cf311f9794cc49ec466a45b40b795036f7af16fb2b8bca3cf7b",
+  "step": "start",
+  "file": "gql_004_getClub.json"
+ },
+ {
+  "op": "getSponsors",
+  "variables": {
+   "channel": "voetbalvlaanderen",
+   "language": "nl",
+   "location": "US"
+  },
+  "hash": "504bc973987d7945333e021ef43e7bcb72bb64d29c97ab93756eb013331b4347",
+  "step": "start",
+  "file": "gql_005_getSponsors.json"
+ },
+ {
+  "op": "GetUpcomingMatch",
+  "variables": {
+   "teamId": "383497",
+   "language": "nl"
+  },
+  "hash": "7e0aa25b6dbe45cede5f1a16320b091be9078a7b9d8cb9cb1402fc35292696fb",
+  "step": "start",
+  "file": "gql_005_GetUpcomingMatch.json"
+ },
+ {
+  "op": "getSeriesAndRankingsQuery",
+  "variables": {
+   "teamId": "383497",
+   "language": "nl"
+  },
+  "hash": "18a00fb0be3d9ac68294cba3c1542b0f48e52a1de5e792a158557f4ce78b9cf1",
+  "step": "start",
+  "file": "gql_007_getSeriesAndRankingsQuery.json"
+ },
+ {
+  "op": "GetNavigationForChannel",
+  "variables": {
+   "channel": "voetbalvlaanderen",
+   "language": "nl",
+   "location": "US"
+  },
+  "hash": "1fa49763668949e72044936b8f7e2fc2bd3de4ce2364f36fbe8e5c2b58c552ec",
+  "step": "start",
+  "file": "gql_008_GetNavigationForChannel.json"
+ },
+ {
+  "op": "GetLastPlayedMatch",
+  "variables": {
+   "teamId": "383497",
+   "language": "nl"
+  },
+  "hash": "93897f7b5497e607536dfd4f3fd39d5cb7e8dc1f76abac6e9ce41ad3cfdf6c91",
+  "step": "start",
+  "file": "gql_009_GetLastPlayedMatch.json"
+ },
+ {
+  "op": "getClubInfo",
+  "variables": {
+   "clubId": "1898",
+   "language": "nl"
+  },
+  "hash": "b98f232fe0bb151bdca8d94a36f6c0808e1efa928ace63c26bbc153380c3d1a0",
+  "step": "start",
+  "file": "gql_010_getClubInfo.json"
+ },
+ {
+  "op": "GetTeamCalendar",
+  "variables": {
+   "teamId": "383497",
+   "language": "nl",
+   "sortByDate": "asc"
+  },
+  "hash": "5cc5fac5f4819eb5aba7e1961e46bb61105a99f234141f0f862a344bdc17b164",
+  "step": "Kalender en uitslagen",
+  "file": "gql_011_GetTeamCalendar.json"
+ },
+ {
+  "note": "geklikt: Kalender en uitslagen",
+  "url_na_klik": "https://www.voetbalvlaanderen.be/club/1898/ploeg/383497/kalender"
+ },
+ {
+  "note": "klik mislukt: Volledige kalender",
+  "error": "e-packages/playwright/_impl/channel_owner.py\", line 353, in finish\n    result = await zone.run_async(lambda: awaitable)\n             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/playwright/_impl/utils/zones.py\", line 58, in run_async\n    return await func()\n           ^^^^^^^^^^^^\nplaywright._impl._errors.TimeoutError: Locator.click: Timeout 8000ms exceeded.\nCall log:\n  - waiting for get_by_text(\"Volledige kalender\").first\n\n"
+ }
+]
