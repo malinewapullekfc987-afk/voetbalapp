@@ -1,0 +1,7 @@
+{
+  "clubs": [
+    {"id": "1898", "name": "KFC Pulle", "slug": "pulle"},
+    {"id": "1273", "name": "KFC Heidebloem Pulderbos", "slug": "pulderbos"}
+  ],
+  "extra_team_ids": []
+}

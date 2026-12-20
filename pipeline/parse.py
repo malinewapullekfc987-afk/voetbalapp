@@ -1,0 +1,48 @@
+"""Zet ruwe API-antwoorden om naar eenvoudige, gecontroleerde structuren. Verzint niets."""
+
+KNOWN_STATES = {"finished": "gespeeld", "planned": "gepland"}
+
+def parse_calendar(data):
+    """data = antwoord van GetTeamCalendar ('data'-deel). Geeft (matches, warnings)."""
+    out, warnings = [], []
+    for m in data.get("teamCalendar") or []:
+        o = m.get("outcome") or {}
+        state = m.get("state")
+        status = KNOWN_STATES.get(state)
+        hg, ag = o.get("homeTeamGoals"), o.get("awayTeamGoals")
+        if status == "gespeeld" and (hg is None or ag is None):
+            warnings.append(f"wedstrijd {m.get('id')} is 'finished' zonder score; niet meegeteld")
+            status = "onbekend"
+        if status is None:
+            status = "onbekend"
+            warnings.append(f"onbekende status '{state}' bij wedstrijd {m.get('id')}")
+        s = m.get("series") or {}
+        out.append({
+            "id": str(m["id"]), "start": m.get("startTime"),
+            "series_id": s.get("id"), "series_name": s.get("name"),
+            "home": _team(m["homeTeam"]), "away": _team(m["awayTeam"]),
+            "status": status, "raw_state": state,
+            "home_goals": hg if status == "gespeeld" else None,
+            "away_goals": ag if status == "gespeeld" else None,
+            "age_group": m.get("ageGroup"),
+        })
+    return out, warnings
+
+def _team(t):
+    return {"id": str(t["id"]), "name": t.get("name"), "club_id": str(t["clubId"]) if t.get("clubId") else None}
+
+def parse_ranking(data):
+    """Geeft lijst reeksen: {id, name, official: [rij,...] of None, series_only: bool}."""
+    t = (data or {}).get("teamSeriesAndRankings") or {}
+    series = {s["serieId"]: {"id": s["serieId"], "name": s["name"], "official": None} for s in t.get("series") or []}
+    for r in t.get("rankings") or []:
+        for rk in r.get("rankings") or []:
+            if rk.get("type") != "generalRanking":
+                continue
+            rows = [{"team_id": str(x["teamId"]), "name": x["name"], "club_id": str(x["clubId"]),
+                     "position": x["position"], "points": x["points"], "played": x["matchesPlayed"],
+                     "won": x["matchesWon"], "drawn": x["matchesDrawn"], "lost": x["matchesLost"],
+                     "gf": x["goalsFor"], "ga": x["goalsAgainst"], "gd": x["goalDifference"]}
+                    for x in rk["teams"]]
+            series.setdefault(r["id"], {"id": r["id"], "name": r["name"], "official": None})["official"] = rows
+    return list(series.values())
