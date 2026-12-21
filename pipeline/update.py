@@ -1,11 +1,16 @@
 """Hoofdpijplijn: ophalen -> controleren tegen officiële stand -> model -> opslaan -> evalueren -> melden."""
 import datetime as dt, json, os, pathlib, re, sys, zlib
 from engine import forecast, model
-from engine.standings import Match, compute_standings
+from engine.standings import FORFEIT_BOTH_AGAINST, Match, compute_standings
 from pipeline import evaluate, notify
 from pipeline.parse import parse_calendar, parse_ranking
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
+def sc(o, home):
+    if o.forfeit == "both":
+        return (0, FORFEIT_BOTH_AGAINST)
+    return (o.home_goals, o.away_goals) if home else (o.away_goals, o.home_goals)
+
 TIEBREAK = ("points", "wins", "goal_diff", "goals_for")
 TIEBREAK_NOTE = ("Gelijke stand wordt hier beslist op wins, doelsaldo en doelpunten voor. "
                  "De officiële regels per reeks zijn NIET gecontroleerd; de officiële stand van Voetbal Vlaanderen blijft leidend.")
@@ -128,10 +133,10 @@ def build_series(sid, s, ms, seeds, n_sim, run_ts):
         mine = [(m, o) for m, o in zip(ms, objs) if o.played and t in (o.home, o.away)]
         res = []
         for m, o in mine:
-            gf, ga = (o.home_goals, o.away_goals) if o.home == t else (o.away_goals, o.home_goals)
+            gf, ga = sc(o, o.home == t)
             res.append("W" if gf > ga else ("L" if gf < ga else "D"))
         def ppg(home):
-            rr = [(o.home_goals, o.away_goals) if home else (o.away_goals, o.home_goals) for m, o in mine if (o.home == t) == home]
+            rr = [sc(o, home) for m, o in mine if (o.home == t) == home]
             pts = sum(3 if a > b else (1 if a == b else 0) for a, b in rr)
             return {"n": len(rr), "ppg": pts / len(rr) if rr else None}
         stats[t] = {"form": res[-5:], "home": ppg(True), "away": ppg(False), "rating": rating[t]}
