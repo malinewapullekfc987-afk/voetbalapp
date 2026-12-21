@@ -23,11 +23,15 @@ jobs:
         run: python -m unittest discover -s tests
       - name: Gegevens ophalen en voorspellingen berekenen
         run: python -m pipeline.update
+      - name: Samenvatting en iconen
+        run: |
+          python -m pipeline.summary
+          python -m pipeline.make_icons
       - name: Opslaan
         run: |
           git config user.name "github-actions"
           git config user.email "actions@github.com"
-          git add docs/data data/state data/predictions
+          git add docs data/state data/predictions
           git commit -m "Update gegevens en voorspellingen" || echo "niets nieuws"
           git pull --rebase
           git push

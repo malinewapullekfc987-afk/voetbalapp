@@ -1,0 +1,18 @@
+name: Fix
+on: workflow_dispatch
+permissions:
+  contents: write
+jobs:
+  fix:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Typefout herstellen
+        run: |
+          sed -i 's/officiîl/officieel/' docs/app.js
+          git config user.name "github-actions"
+          git config user.email "actions@github.com"
+          git add docs/app.js
+          git commit -m "Typefout in app hersteld" || echo "niets te herstellen"
+          git pull --rebase
+          git push

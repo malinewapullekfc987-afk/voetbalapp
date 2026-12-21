@@ -13,6 +13,13 @@ def parse_calendar(data):
         if status == "gespeeld" and (hg is None or ag is None):
             warnings.append(f"wedstrijd {m.get('id')} is 'finished' zonder score; niet meegeteld")
             status = "onbekend"
+        forfeit = None
+        if state == "forfeitByOneTeam" and hg is not None and ag is not None:
+            status, forfeit = "gespeeld", "one"
+        elif state == "forfeitByBothTeams":
+            status, forfeit = "gespeeld", "both"
+        elif state in ("generalForfeit", "forfeitByOneTeam"):
+            status = "forfait_niet_geteld"      # geen score bekend of algemeen niet-opkomen
         if status is None:
             status = "onbekend"
             warnings.append(f"onbekende status '{state}' bij wedstrijd {m.get('id')}")
@@ -22,10 +29,11 @@ def parse_calendar(data):
             "series_id": s.get("id"), "series_name": s.get("name"),
             "home": _team(m["homeTeam"]), "away": _team(m["awayTeam"]),
             "status": status, "raw_state": state,
-            "home_goals": hg if status == "gespeeld" else None,
-            "away_goals": ag if status == "gespeeld" else None,
+            "home_goals": hg if status == "gespeeld" and forfeit != "both" else None,
+            "away_goals": ag if status == "gespeeld" and forfeit != "both" else None,
+            "forfeit": forfeit,
             "age_group": m.get("ageGroup"),
-            "outcome_raw": o if status == "onbekend" else None,   # ruwe uitslag bewaren bij forfait e.d.
+            "outcome_raw": o if status in ("onbekend", "forfait_niet_geteld") else None,   # ruwe uitslag bewaren bij forfait e.d.
         })
     return out, warnings
 

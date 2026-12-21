@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang='nl'>
+<head>
+<meta charset='utf-8'>
+<meta name='viewport' content='width=device-width,initial-scale=1,viewport-fit=cover'>
+<meta name='theme-color' content='#0b1210'>
+<meta name='description' content='Competitiestanden, analyse en eindstandvoorspellingen voor KFC Pulle en KFC Heidebloem Pulderbos.'>
+<title>VoetbalRadar</title>
+<link rel='manifest' href='manifest.webmanifest'>
+<link rel='icon' href='icons/icon-192.png'>
+<link rel='apple-touch-icon' href='icons/icon-192.png'>
+<link rel='stylesheet' href='app.css'>
+</head>
+<body>
+<header class='top'>
+  <a class='brand' href='#/'><span class='dot'></span>VoetbalRadar</a>
+  <div id='status' class='status'>laden…</div>
+</header>
+<div id='banner'></div>
+<main id='view' aria-live='polite'></main>
+<nav class='tabs' id='tabs'>
+  <a href='#/' data-r=''>Start</a>
+  <a href='#/compare' data-r='compare'>Vergelijk</a>
+  <a href='#/accuracy' data-r='accuracy'>Nauwkeurigheid</a>
+  <a href='#/settings' data-r='settings'>Instellingen</a>
+</nav>
+<script src='app.js'></script>
+</body>
+</html>

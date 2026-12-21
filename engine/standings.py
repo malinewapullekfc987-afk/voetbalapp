@@ -2,6 +2,9 @@
 from dataclasses import dataclass
 
 SUPPORTED_KEYS = ("points", "wins", "goal_diff", "goals_for")
+# Forfait door beide ploegen: elke ploeg krijgt een nederlaag en 5 tegendoelpunten.
+# Afgeleid uit het verschil met de officiële stand (zie controle per reeks).
+FORFEIT_BOTH_AGAINST = 5
 
 @dataclass
 class Match:
@@ -10,10 +13,13 @@ class Match:
     home_goals: int | None = None
     away_goals: int | None = None
     status: str = "gespeeld"   # alleen 'gespeeld' telt mee
+    forfeit: str | None = None  # None | 'one' (score staat in de uitslag) | 'both' (beide ploegen verliezen)
 
     @property
     def played(self):
-        return self.status == "gespeeld" and self.home_goals is not None and self.away_goals is not None
+        if self.status != "gespeeld":
+            return False
+        return self.forfeit == "both" or (self.home_goals is not None and self.away_goals is not None)
 
 def compute_standings(teams, matches, tiebreak=("points", "wins", "goal_diff", "goals_for")):
     for k in tiebreak:
@@ -24,6 +30,10 @@ def compute_standings(teams, matches, tiebreak=("points", "wins", "goal_diff", "
         if not m.played:
             continue
         h, a = t[m.home], t[m.away]
+        if m.forfeit == "both":
+            for x in (h, a):
+                x["played"] += 1; x["losses"] += 1; x["goals_against"] += FORFEIT_BOTH_AGAINST
+            continue
         for x, gf, ga in ((h, m.home_goals, m.away_goals), (a, m.away_goals, m.home_goals)):
             x["played"] += 1; x["goals_for"] += gf; x["goals_against"] += ga
         if m.home_goals > m.away_goals:

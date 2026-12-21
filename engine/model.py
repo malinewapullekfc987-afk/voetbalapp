@@ -3,17 +3,18 @@
 Methode (kort):
 - Aanvals-/verdedigingssterkte per ploeg uit gespeelde wedstrijden, met recentheidsgewicht
   en krimp ("shrinkage") naar het competitiegemiddelde bij weinig wedstrijden.
-- Verwachte doelpunten: thuis = gem_thuis * aanval_thuis * verdediging_uit (zonder correlatiecorrectie).
-- Resterende wedstrijden worden n keer gesimuleerd; stand per simulatie via dezelfde tiebreak-regels.
+- Verwachte doelpunten: thuis = gem_thuis * aanval_thuis * verdediging_uit * ... (standaard Dixon-Coles-achtig, zonder correlatiecorrectie).
+- Resterende wedstrijden worden n keer gesimuleerd; stand per simulatie via compute_standings-regels.
 - Scenario's = percentielen van de gesimuleerde eindpunten (P90 / P50 / P10), geen verzonnen opslagen.
 """
 import numpy as np
-from .standings import Match, SUPPORTED_KEYS
+from .standings import Match, SUPPORTED_KEYS, FORFEIT_BOTH_AGAINST
 
 MODEL_VERSION = "poisson-mc-0.1"
 
 def team_strengths(teams, played, shrink=6.0, half_life_matches=10.0):
     """Geeft (avg_home, avg_away, attack, defense, n_games). Recentere wedstrijden wegen zwaarder."""
+    played = [m for m in played if not getattr(m, "forfeit", None)]   # forfaitscores zeggen niets over sterkte
     n = len(played)
     avg_home = np.mean([m.home_goals for m in played]) if n else 1.5
     avg_away = np.mean([m.away_goals for m in played]) if n else 1.2
@@ -67,6 +68,9 @@ def simulate(teams, matches, n_sim=10000, tiebreak=("points", "wins", "goal_diff
     base = np.zeros((4, nt))  # points, gf, ga, wins
     for m in played:
         h, a = idx[m.home], idx[m.away]
+        if getattr(m, "forfeit", None) == "both":
+            base[2, h] += FORFEIT_BOTH_AGAINST; base[2, a] += FORFEIT_BOTH_AGAINST
+            continue
         base[1, h] += m.home_goals; base[2, h] += m.away_goals
         base[1, a] += m.away_goals; base[2, a] += m.home_goals
         if m.home_goals > m.away_goals: base[0, h] += 3; base[3, h] += 1

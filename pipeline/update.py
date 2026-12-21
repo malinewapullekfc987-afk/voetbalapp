@@ -14,14 +14,16 @@ def now_iso():
     return dt.datetime.now(dt.timezone.utc).replace(microsecond=0).isoformat()
 
 def age_group(name):
-    m = re.search(r"\bU\s?(\d{1,2})\b", name or "", re.I)
+    m = re.search(r"(?<![A-Za-z])U ?([0-9]{1,2})(?![0-9])", name or "", re.I)
     if m:
         return f"U{int(m.group(1))}"
     return "Senioren" if re.search(r"eerste|reserve|elftal", name or "", re.I) else None
 
 def sim_status(m):
-    if m["status"] in ("gespeeld", "gepland"):
+    if m["status"] in ("gespeeld", "gepland", "uitgesteld"):
         return m["status"]
+    if m["status"] == "forfait_niet_geteld":
+        return "afgelast"
     raw = (m.get("raw_state") or "").lower()
     return "afgelast" if ("cancel" in raw or "afgelast" in raw) else "uitgesteld"
 
@@ -83,13 +85,15 @@ def build_series(sid, s, ms, seeds, n_sim, run_ts):
         for side in ("home", "away"):
             names.setdefault(m[side]["id"], m[side]["name"]); clubs.setdefault(m[side]["id"], m[side]["club_id"])
     ids = sorted(set(names) | s["participants"])
-    objs = [Match(m["home"]["id"], m["away"]["id"], m["home_goals"], m["away_goals"], sim_status(m)) for m in ms]
+    objs = [Match(m["home"]["id"], m["away"]["id"], m["home_goals"], m["away_goals"], sim_status(m), m.get("forfeit")) for m in ms]
     own = compute_standings(ids, objs, TIEBREAK)
     for r in own:
         r["name"] = names.get(r["team"]); r["team_id"] = r.pop("team")
     # controle tegen officiële stand
     check = {"status": "geen_officiele_stand", "mismatches": []}
-    if s["official"]:
+    if s["official"] and all(o["points"] is None for o in s["official"]):
+        check["status"] = "geen_klassement"      # reeks zonder punten/klassement in de officiële bron
+    elif s["official"]:
         check["status"] = "ok"
         mine = {r["team_id"]: r for r in own}
         for o in s["official"]:
@@ -132,11 +136,12 @@ def build_series(sid, s, ms, seeds, n_sim, run_ts):
             return {"n": len(rr), "ppg": pts / len(rr) if rr else None}
         stats[t] = {"form": res[-5:], "home": ppg(True), "away": ppg(False), "rating": rating[t]}
     unknown = sorted({m["raw_state"] for m in ms if m["status"] == "onbekend"})
+    kind = "beker" if re.match(r"^(BvA|Beker)", s["name"] or "", re.I) else "competitie"
     warnings = [f"onbekende wedstrijdstatus: {u}" for u in unknown]
     if not played:
         warnings.append("nog geen gespeelde wedstrijden in deze reeks: voorspelling is niet onderbouwd door resultaten")
     return {
-        "id": sid, "name": s["name"], "updated_at": run_ts,
+        "id": sid, "name": s["name"], "kind": kind, "updated_at": run_ts,
         "source": {"name": "Voetbal Vlaanderen (officiële GraphQL-gegevens van voetbalvlaanderen.be)", "official": True},
         "teams": {t: {"name": names.get(t), "club_id": clubs.get(t), "tracked": t in seeds} for t in ids},
         "official": s["official"], "own": own, "check": check,
