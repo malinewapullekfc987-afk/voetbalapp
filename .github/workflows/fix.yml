@@ -7,12 +7,31 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - name: Typefout herstellen
+      - name: Fout bij forfait door beide ploegen herstellen
         run: |
-          sed -i 's/officiîl/officieel/' docs/app.js
+          python3 - <<'PY'
+          p = 'pipeline/update.py'
+          s = open(p).read()
+          def swap(old, new):
+              global s
+              assert s.count(old) == 1, 'niet precies 1x gevonden: ' + old
+              s = s.replace(old, new)
+          swap('from engine.standings import Match, compute_standings', 'from engine.standings import FORFEIT_BOTH_AGAINST, Match, compute_standings')
+          lines = ['def sc(o, home):',
+                   '    if o.forfeit == "both":',
+                   '        return (0, FORFEIT_BOTH_AGAINST)',
+                   '    return (o.home_goals, o.away_goals) if home else (o.away_goals, o.home_goals)']
+          swap('TIEBREAK = (', chr(10).join(lines) + chr(10) + chr(10) + 'TIEBREAK = (')
+          swap('gf, ga = (o.home_goals, o.away_goals) if o.home == t else (o.away_goals, o.home_goals)', 'gf, ga = sc(o, o.home == t)')
+          swap('rr = [(o.home_goals, o.away_goals) if home else (o.away_goals, o.home_goals) for m, o in mine if (o.home == t) == home]', 'rr = [sc(o, home) for m, o in mine if (o.home == t) == home]')
+          open(p, 'w').write(s)
+          print('update.py aangepast')
+          PY
+      - name: Opslaan
+        run: |
           git config user.name "github-actions"
           git config user.email "actions@github.com"
-          git add docs/app.js
-          git commit -m "Typefout in app hersteld" || echo "niets te herstellen"
+          git add pipeline/update.py
+          git commit -m "Fout bij forfait door beide ploegen hersteld" || echo "niets te herstellen"
           git pull --rebase
           git push
