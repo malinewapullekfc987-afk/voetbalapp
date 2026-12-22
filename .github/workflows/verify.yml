@@ -1,0 +1,18 @@
+name: Verify
+on: workflow_dispatch
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Website live controleren
+        run: |
+          set -e
+          B=https://malinewapullekfc987-afk.github.io/voetbalapp
+          for p in "" app.js app.css sw.js manifest.webmanifest icons/icon-192.png icons/icon-512.png data/meta.json data/home.json data/index.json data/teams.json; do
+            code=$(curl -s -o /dev/null -w '%{http_code}' "$B/$p")
+            echo "$code  /$p"
+            [ "$code" = 200 ]
+          done
+          curl -s "$B/data/meta.json" | python3 -c "import sys,json; m=json.load(sys.stdin); print('gegevens bijgewerkt op', m['updated_at'])"
+          curl -s "$B/manifest.webmanifest" | python3 -c "import sys,json; m=json.load(sys.stdin); print('manifest ok:', m['name'])"
+          curl -s "$B/" | grep -c VoetbalRadar
