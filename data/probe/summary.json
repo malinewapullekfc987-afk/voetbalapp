@@ -1,0 +1,71 @@
+{
+ "leagues_belgium": {
+  "status": 200,
+  "bytes": 12541
+ },
+ "leagues_found": [
+  [
+   "4623",
+   "Belgian Challenger Pro League"
+  ],
+  [
+   "5831",
+   "Belgian Cup"
+  ],
+  [
+   "4338",
+   "Belgian Pro League"
+  ],
+  [
+   "5923",
+   "Belgian Super Cup"
+  ],
+  [
+   "5942",
+   "Belgian Womens Pro League"
+  ]
+ ],
+ "table_4623_2026-2027": {
+  "status": 200,
+  "bytes": 2767
+ },
+ "events_4623_2026-2027": {
+  "status": 200,
+  "bytes": 16381
+ },
+ "table_4623_2025-2026": {
+  "status": 200,
+  "bytes": 2791
+ },
+ "events_4623_2025-2026": {
+  "status": 200,
+  "bytes": 16250
+ },
+ "table_5831_2026-2027": {
+  "error": "Expecting value: line 1 column 1 (char 0)"
+ },
+ "events_5831_2026-2027": {
+  "status": 200,
+  "bytes": 14735
+ },
+ "table_5831_2025-2026": {
+  "error": "Expecting value: line 1 column 1 (char 0)"
+ },
+ "events_5831_2025-2026": {
+  "status": 200,
+  "bytes": 14383
+ },
+ "table_4338_2026-2027": {
+  "status": 200,
+  "bytes": 2659
+ },
+ "events_4338_2026-2027": {
+  "error": "HTTP Error 429: Too Many Requests"
+ },
+ "table_4338_2025-2026": {
+  "error": "HTTP Error 429: Too Many Requests"
+ },
+ "events_4338_2025-2026": {
+  "error": "HTTP Error 429: Too Many Requests"
+ }
+}
