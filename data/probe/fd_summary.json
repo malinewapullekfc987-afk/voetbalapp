@@ -1,0 +1,1165 @@
+{
+ "status": 200,
+ "headers": {
+  "X-Requests-Available": "49",
+  "X-RequestCounter-Reset": "86400",
+  "X-API-Version": "v4",
+  "X-Authenticated-Client": "anonymous",
+  "X-Cache-Status": "BYPASS"
+ },
+ "count": 192,
+ "list": [
+  [
+   "ACQ",
+   "Africa Cup Of Nations - Qualification",
+   "Africa",
+   "TIER_FOUR"
+  ],
+  [
+   "AC",
+   "Africa Cup Of Nations",
+   "Africa",
+   "TIER_FOUR"
+  ],
+  [
+   "ACL",
+   "AFC Champions League",
+   "Africa",
+   "TIER_FOUR"
+  ],
+  [
+   "QCAF",
+   "WC Qualification CAF",
+   "Africa",
+   "TIER_FOUR"
+  ],
+  [
+   "PBN",
+   "Primera B Nacional",
+   "Argentina",
+   "TIER_FOUR"
+  ],
+  [
+   "CAR",
+   "Copa Argentina",
+   "Argentina",
+   "TIER_THREE"
+  ],
+  [
+   "ASL",
+   "Liga Profesional",
+   "Argentina",
+   "TIER_TWO"
+  ],
+  [
+   "SCA",
+   "Supercopa Argentina",
+   "Argentina",
+   "TIER_FOUR"
+  ],
+  [
+   "CDLP",
+   "Copa Liga Profesional",
+   "Argentina",
+   "TIER_FOUR"
+  ],
+  [
+   "QAFC",
+   "WC Qualification AFC",
+   "Asia",
+   "TIER_FOUR"
+  ],
+  [
+   "AAL",
+   "A League",
+   "Australia",
+   "TIER_TWO"
+  ],
+  [
+   "AUCU",
+   "Australian Cup",
+   "Australia",
+   "TIER_FOUR"
+  ],
+  [
+   "AEL",
+   "Liga Zwa",
+   "Austria",
+   "TIER_FOUR"
+  ],
+  [
+   "ABL",
+   "Bundesliga",
+   "Austria",
+   "TIER_THREE"
+  ],
+  [
+   "APL",
+   "Playoffs 1/2",
+   "Austria",
+   "TIER_TWO"
+  ],
+  [
+   null,
+   "ÖFB Cup",
+   "Austria",
+   "TIER_FOUR"
+  ],
+  [
+   "CB",
+   "Coupe de Belgique",
+   "Belgium",
+   "TIER_FOUR"
+  ],
+  [
+   null,
+   "Division 1B",
+   "Belgium",
+   "TIER_FOUR"
+  ],
+  [
+   "BJL",
+   "Jupiler Pro League",
+   "Belgium",
+   "TIER_TWO"
+  ],
+  [
+   "BJPP",
+   "Playoffs",
+   "Belgium",
+   "TIER_FOUR"
+  ],
+  [
+   "SDB",
+   "Supercoupe de Belgique",
+   "Belgium",
+   "TIER_FOUR"
+  ],
+  [
+   null,
+   "LFPB",
+   "Bolivia",
+   "TIER_FOUR"
+  ],
+  [
+   null,
+   "Premier Liga",
+   "Bosnia and Herzegovina",
+   "TIER_FOUR"
+  ],
+  [
+   "CDB",
+   "Copa do Brasil",
+   "Brazil",
+   "TIER_FOUR"
+  ],
+  [
+   null,
+   "Série D",
+   "Brazil",
+   "TIER_FOUR"
+  ],
+  [
+   null,
+   "Série C",
+   "Brazil",
+   "TIER_FOUR"
+  ],
+  [
+   "BSB",
+   "Campeonato Brasileiro Série B",
+   "Brazil",
+   "TIER_THREE"
+  ],
+  [
+   "BSA",
+   "Campeonato Brasileiro Série A",
+   "Brazil",
+   "TIER_ONE"
+  ],
+  [
+   null,
+   "Kupa na Bulgarija",
+   "Bulgaria",
+   "TIER_FOUR"
+  ],
+  [
+   null,
+   "A PFG",
+   "Bulgaria",
+   "TIER_FOUR"
+  ],
+  [
+   null,
+   "Canadian Championship",
+   "Canada",
+   "TIER_FOUR"
+  ],
+  [
+   null,
+   "Supercopa de Chile",
+   "Chile",
+   "TIER_FOUR"
+  ],
+  [
+   "CPD",
+   "Primera División",
+   "Chile",
+   "TIER_THREE"
+  ],
+  [
+   null,
+   "Playoffs 1/2",
+   "Chile",
+   "TIER_FOUR"
+  ],
+  [
+   "CSL",
+   "Chinese Super League",
+   "China PR",
+   "TIER_FOUR"
+  ],
+  [
+   "CLP",
+   "Primera A",
+   "Colombia",
+   "TIER_FOUR"
+  ],
+  [
+   null,
+   "Superliga de Colombia",
+   "Colombia",
+   "TIER_FOUR"
+  ],
+  [
+   "PRVA",
+   "Prva Liga",
+   "Croatia",
+   "TIER_FOUR"
+  ],
+  [
+   "CFD",
+   "Cyprus First Division",
+   "Cyprus",
+   "TIER_FOUR"
+  ],
+  [
+   null,
+   "Synot Liga",
+   "Czech Republic",
+   "TIER_FOUR"
+  ],
+  [
+   "CFL",
+   "Czech First League",
+   "Czech Republic",
+   "TIER_FOUR"
+  ],
+  [
+   null,
+   "DBU Pokalen",
+   "Denmark",
+   "TIER_FOUR"
+  ],
+  [
+   "DSU",
+   "Superliga",
+   "Denmark",
+   "TIER_THREE"
+  ],
+  [
+   "DELP",
+   "Euro League - Playoff",
+   "Denmark",
+   "TIER_FOUR"
+  ],
+  [
+   "ELP",
+   "Liga Pro",
+   "Ecuador",
+   "TIER_FOUR"
+  ],
+  [
+   "FLC",
+   "Football League Cup",
+   "England",
+   "TIER_THREE"
+  ],
+  [
+   "COM",
+   "FA Community Shield",
+   "England",
+   "TIER_FOUR"
+  ],
+  [
+   "FAC",
+   "FA Cup",
+   "England",
+   "TIER_TWO"
+  ],
+  [
+   "ENL",
+   "National League",
+   "England",
+   "TIER_FOUR"
+  ],
+  [
+   "EL2",
+   "League Two",
+   "England",
+   "TIER_THREE"
+  ],
+  [
+   "EL1",
+   "League One",
+   "England",
+   "TIER_TWO"
+  ],
+  [
+   "ELC",
+   "Championship",
+   "England",
+   "TIER_ONE"
+  ],
+  [
+   "PL",
+   "Premier League",
+   "England",
+   "TIER_ONE"
+  ],
+  [
+   "WSL",
+   "Women's Super League",
+   "England",
+   "TIER_FOUR"
+  ],
+  [
+   "FACQ",
+   "FA Cup - Qualification",
+   "England",
+   "TIER_FOUR"
+  ],
+  [
+   null,
+   "Meistriliiga",
+   "Estonia",
+   "TIER_FOUR"
+  ],
+  [
+   "ECF",
+   "UEFA Women's Euro",
+   "Europe",
+   "TIER_TWO"
+  ],
+  [
+   "EL",
+   "UEFA Europa League",
+   "Europe",
+   "TIER_TWO"
+  ],
+  [
+   "CL",
+   "UEFA Champions League",
+   "Europe",
+   "TIER_ONE"
+  ],
+  [
+   "UCL",
+   "UEFA Conference League",
+   "Europe",
+   "TIER_FOUR"
+  ],
+  [
+   "EC",
+   "European Championship",
+   "Europe",
+   "TIER_ONE"
+  ],
+  [
+   "UNL",
+   "UEFA Nations League",
+   "Europe",
+   "TIER_FOUR"
+  ],
+  [
+   "CLQ",
+   "Champions League Qualification",
+   "Europe",
+   "TIER_TWO"
+  ],
+  [
+   "QUFA",
+   "WC Qualification UEFA",
+   "Europe",
+   "TIER_FOUR"
+  ],
+  [
+   "COLQ",
+   "Conference League Qualification",
+   "Europe",
+   "TIER_FOUR"
+  ],
+  [
+   "ECQ",
+   "European Championship Qualifiers",
+   "Europe",
+   "TIER_FOUR"
+  ],
+  [
+   "ESC",
+   "UEFA Super Cup",
+   "Europe",
+   "TIER_FOUR"
+  ],
+  [
+   "ELQ",
+   "Europa League Qualification",
+   "Europe",
+   "TIER_THREE"
+  ],
+  [
+   null,
+   "Suomen Cup",
+   "Finland",
+   "TIER_FOUR"
+  ],
+  [
+   "VEI",
+   "Veikkausliiga",
+   "Finland",
+   "TIER_THREE"
+  ],
+  [
+   "FRC",
+   "Coupe de la Ligue",
+   "France",
+   "TIER_FOUR"
+  ],
+  [
+   "FL2",
+   "Ligue 2",
+   "France",
+   "TIER_TWO"
+  ],
+  [
+   "FL1",
+   "Ligue 1",
+   "France",
+   "TIER_ONE"
+  ],
+  [
+   "TDC",
+   "Trophée des Champions",
+   "France",
+   "TIER_FOUR"
+  ],
+  [
+   "CDF",
+   "Coupe de France",
+   "France",
+   "TIER_FOUR"
+  ],
+  [
+   "FPL",
+   "Playoffs 1/2",
+   "France",
+   "TIER_FOUR"
+  ],
+  [
+   null,
+   "Playoffs 2/3",
+   "France",
+   "TIER_FOUR"
+  ],
+  [
+   "RLW",
+   "Regionalliga West",
+   "Germany",
+   "TIER_FOUR"
+  ],
+  [
+   "RBY",
+   "Regionalliga Bayern",
+   "Germany",
+   "TIER_FOUR"
+  ],
+  [
+   "RNO",
+   "Regionalliga Nordost",
+   "Germany",
+   "TIER_FOUR"
+  ],
+  [
+   "RSW",
+   "Regionalliga Südwest",
+   "Germany",
+   "TIER_FOUR"
+  ],
+  [
+   "RLN",
+   "Regionalliga Nord",
+   "Germany",
+   "TIER_FOUR"
+  ],
+  [
+   "BLREL",
+   "Relegation",
+   "Germany",
+   "TIER_FOUR"
+  ],
+  [
+   "GSC",
+   "DFL Super Cup",
+   "Germany",
+   "TIER_FOUR"
+  ],
+  [
+   "DFB",
+   "DFB-Pokal",
+   "Germany",
+   "TIER_TWO"
+  ],
+  [
+   "REG",
+   "Regionalliga",
+   "Germany",
+   "TIER_THREE"
+  ],
+  [
+   "BL3",
+   "3. Bundesliga",
+   "Germany",
+   "TIER_THREE"
+  ],
+  [
+   "BL2",
+   "2. Bundesliga",
+   "Germany",
+   "TIER_TWO"
+  ],
+  [
+   "BL1",
+   "Bundesliga",
+   "Germany",
+   "TIER_ONE"
+  ],
+  [
+   "FBL",
+   "Frauen Bundesliga",
+   "Germany",
+   "TIER_FOUR"
+  ],
+  [
+   null,
+   "Greek Cup",
+   "Greece",
+   "TIER_FOUR"
+  ],
+  [
+   "GSL",
+   "Super League",
+   "Greece",
+   "TIER_FOUR"
+  ],
+  [
+   null,
+   "Souper Kap Ellados",
+   "Greece",
+   "TIER_FOUR"
+  ],
+  [
+   null,
+   "Magyar Kupa",
+   "Hungary",
+   "TIER_FOUR"
+  ],
+  [
+   "HNB",
+   "NB I",
+   "Hungary",
+   "TIER_THREE"
+  ],
+  [
+   null,
+   "Úrvalsdeild",
+   "Iceland",
+   "TIER_FOUR"
+  ],
+  [
+   null,
+   "I-League",
+   "India",
+   "TIER_FOUR"
+  ],
+  [
+   "ISL",
+   "Indian Super League",
+   "India",
+   "TIER_FOUR"
+  ],
+  [
+   "ILH",
+   "Ligat ha'Al",
+   "Israel",
+   "TIER_FOUR"
+  ],
+  [
+   "IPL",
+   "Playoffs 1/2",
+   "Italy",
+   "TIER_FOUR"
+  ],
+  [
+   "ISCB",
+   "Serie C - Girone B",
+   "Italy",
+   "TIER_FOUR"
+  ],
+  [
+   "ISCC",
+   "Serie C - Girone C",
+   "Italy",
+   "TIER_FOUR"
+  ],
+  [
+   "ISCA",
+   "Serie C - Girone A",
+   "Italy",
+   "TIER_FOUR"
+  ],
+  [
+   "ISC",
+   "Supercoppa",
+   "Italy",
+   "TIER_FOUR"
+  ],
+  [
+   "CIT",
+   "Coppa Italia",
+   "Italy",
+   "TIER_THREE"
+  ],
+  [
+   null,
+   "Serie C",
+   "Italy",
+   "TIER_FOUR"
+  ],
+  [
+   "SB",
+   "Serie B",
+   "Italy",
+   "TIER_TWO"
+  ],
+  [
+   "SA",
+   "Serie A",
+   "Italy",
+   "TIER_ONE"
+  ],
+  [
+   null,
+   "J.League Cup",
+   "Japan",
+   "TIER_FOUR"
+  ],
+  [
+   "J2L",
+   "J. League Division 2",
+   "Japan",
+   "TIER_FOUR"
+  ],
+  [
+   "JJL",
+   "J. League",
+   "Japan",
+   "TIER_TWO"
+  ],
+  [
+   null,
+   "Super Cup",
+   "Japan",
+   "TIER_FOUR"
+  ],
+  [
+   null,
+   "Virslīga",
+   "Latvia",
+   "TIER_FOUR"
+  ],
+  [
+   null,
+   "A Lyga",
+   "Lithuania",
+   "TIER_FOUR"
+  ],
+  [
+   null,
+   "Premier League",
+   "Malta",
+   "TIER_FOUR"
+  ],
+  [
+   null,
+   "Copa MX",
+   "Mexico",
+   "TIER_FOUR"
+  ],
+  [
+   "SCMX",
+   "SuperCopa MX",
+   "Mexico",
+   "TIER_FOUR"
+  ],
+  [
+   "LMX",
+   "Liga MX",
+   "Mexico",
+   "TIER_THREE"
+  ],
+  [
+   "KNV",
+   "KNVB Beker",
+   "Netherlands",
+   "TIER_THREE"
+  ],
+  [
+   "DJL",
+   "Eerste Divisie",
+   "Netherlands",
+   "TIER_THREE"
+  ],
+  [
+   "DED",
+   "Eredivisie",
+   "Netherlands",
+   "TIER_ONE"
+  ],
+  [
+   "JCS",
+   "Johan Cruijff Schaal",
+   "Netherlands",
+   "TIER_FOUR"
+  ],
+  [
+   null,
+   "League Cup",
+   "Northern Ireland",
+   "TIER_FOUR"
+  ],
+  [
+   "NIP",
+   "Premiership",
+   "Northern Ireland",
+   "TIER_FOUR"
+  ],
+  [
+   "TIP",
+   "Tippeligaen",
+   "Norway",
+   "TIER_THREE"
+  ],
+  [
+   null,
+   "1. divisjon",
+   "Norway",
+   "TIER_FOUR"
+  ],
+  [
+   null,
+   "Playoffs 1/2",
+   "Norway",
+   "TIER_FOUR"
+  ],
+  [
+   "QOFC",
+   "WC Qualification OFC",
+   "Oceania",
+   "TIER_FOUR"
+  ],
+  [
+   null,
+   "Liga Panameña de Fútbol",
+   "Panama",
+   "TIER_FOUR"
+  ],
+  [
+   "PCDP",
+   "Copa de Primera",
+   "Paraguay",
+   "TIER_FOUR"
+  ],
+  [
+   "PPD",
+   "Primera División",
+   "Peru",
+   "TIER_THREE"
+  ],
+  [
+   "PEK",
+   "Exstraklasa",
+   "Poland",
+   "TIER_THREE"
+  ],
+  [
+   "PD1",
+   "Division 1",
+   "Poland",
+   "TIER_FOUR"
+  ],
+  [
+   null,
+   "Superpuchar Polski",
+   "Poland",
+   "TIER_FOUR"
+  ],
+  [
+   null,
+   "Puchar Polski",
+   "Poland",
+   "TIER_FOUR"
+  ],
+  [
+   "TDP",
+   "Taça de Portugal",
+   "Portugal",
+   "TIER_FOUR"
+  ],
+  [
+   "PSL",
+   "Liga2 Cabovisão",
+   "Portugal",
+   "TIER_FOUR"
+  ],
+  [
+   "PPL",
+   "Primeira Liga",
+   "Portugal",
+   "TIER_ONE"
+  ],
+  [
+   "SCO",
+   "Supertaça Cândido de Oliveira",
+   "Portugal",
+   "TIER_FOUR"
+  ],
+  [
+   "TDL",
+   "Taça da Liga",
+   "Portugal",
+   "TIER_FOUR"
+  ],
+  [
+   null,
+   "Premier Division",
+   "Republic of Ireland",
+   "TIER_FOUR"
+  ],
+  [
+   null,
+   "Liga II",
+   "Romania",
+   "TIER_FOUR"
+  ],
+  [
+   "RL1",
+   "Liga I",
+   "Romania",
+   "TIER_THREE"
+  ],
+  [
+   null,
+   "Supercupa României",
+   "Romania",
+   "TIER_FOUR"
+  ],
+  [
+   null,
+   "Russian Cup",
+   "Russia",
+   "TIER_FOUR"
+  ],
+  [
+   null,
+   "FNL",
+   "Russia",
+   "TIER_FOUR"
+  ],
+  [
+   "RFPL",
+   "RFPL",
+   "Russia",
+   "TIER_TWO"
+  ],
+  [
+   null,
+   "Playoffs 1/2",
+   "Russia",
+   "TIER_FOUR"
+  ],
+  [
+   null,
+   "Russian Super Cup",
+   "Russia",
+   "TIER_FOUR"
+  ],
+  [
+   "SCC",
+   "Scottish Cup",
+   "Scotland",
+   "TIER_FOUR"
+  ],
+  [
+   null,
+   "Championship",
+   "Scotland",
+   "TIER_FOUR"
+  ],
+  [
+   "SPL",
+   "Premier League",
+   "Scotland",
+   "TIER_TWO"
+  ],
+  [
+   null,
+   "Playoffs 2/3",
+   "Scotland",
+   "TIER_FOUR"
+  ],
+  [
+   "SPRV",
+   "PrvaLiga",
+   "Slovenia",
+   "TIER_FOUR"
+  ],
+  [
+   null,
+   "ABSA Premiership",
+   "South Africa",
+   "TIER_FOUR"
+  ],
+  [
+   "CLI",
+   "Copa Libertadores",
+   "South America",
+   "TIER_FOUR"
+  ],
+  [
+   "CA",
+   "Copa America",
+   "South America",
+   "TIER_FOUR"
+  ],
+  [
+   "CS",
+   "Copa Sudamericana",
+   "South America",
+   "TIER_FOUR"
+  ],
+  [
+   "QCBL",
+   "WC Qualification CONMEBOL",
+   "South America",
+   "TIER_FOUR"
+  ],
+  [
+   "CDR",
+   "Copa del Rey",
+   "Spain",
+   "TIER_THREE"
+  ],
+  [
+   "SD",
+   "Segunda División",
+   "Spain",
+   "TIER_TWO"
+  ],
+  [
+   "PD",
+   "Primera Division",
+   "Spain",
+   "TIER_ONE"
+  ],
+  [
+   "LLP",
+   "La Liga Play-Offs",
+   "Spain",
+   "TIER_FOUR"
+  ],
+  [
+   "SDE",
+   "Supercopa de España",
+   "Spain",
+   "TIER_FOUR"
+  ],
+  [
+   null,
+   "Superettan",
+   "Sweden",
+   "TIER_FOUR"
+  ],
+  [
+   "ALL",
+   "Allsvenskan",
+   "Sweden",
+   "TIER_THREE"
+  ],
+  [
+   null,
+   "Playoffs 1/2",
+   "Sweden",
+   "TIER_FOUR"
+  ],
+  [
+   null,
+   "Svenska Supercupen",
+   "Sweden",
+   "TIER_FOUR"
+  ],
+  [
+   null,
+   "Playoffs 2/3",
+   "Sweden",
+   "TIER_FOUR"
+  ],
+  [
+   "SC",
+   "Schweizer Pokal",
+   "Switzerland",
+   "TIER_FOUR"
+  ],
+  [
+   "SSL",
+   "Super League",
+   "Switzerland",
+   "TIER_THREE"
+  ],
+  [
+   "T1L",
+   "1. Lig",
+   "Turkey",
+   "TIER_FOUR"
+  ],
+  [
+   "TSL",
+   "Süper Lig",
+   "Turkey",
+   "TIER_THREE"
+  ],
+  [
+   null,
+   "TFF Süper Kupa",
+   "Turkey",
+   "TIER_FOUR"
+  ],
+  [
+   null,
+   "Kubok Ukrainy",
+   "Ukraine",
+   "TIER_FOUR"
+  ],
+  [
+   "UPL",
+   "Premier Liha",
+   "Ukraine",
+   "TIER_THREE"
+  ],
+  [
+   null,
+   "Superkubok Ukrainy",
+   "Ukraine",
+   "TIER_FOUR"
+  ],
+  [
+   null,
+   "Playoffs 1/2",
+   "Ukraine",
+   "TIER_FOUR"
+  ],
+  [
+   "MLS",
+   "MLS",
+   "United States",
+   "TIER_TWO"
+  ],
+  [
+   "MLSP",
+   "MLS - Playoffs",
+   "United States",
+   "TIER_FOUR"
+  ],
+  [
+   "UPD",
+   "Primera División",
+   "Uruguay",
+   "TIER_FOUR"
+  ],
+  [
+   "SUCU",
+   "Supercopa Uruguay",
+   "Uruguay",
+   "TIER_FOUR"
+  ],
+  [
+   null,
+   "Primera División",
+   "Venezuela",
+   "TIER_FOUR"
+  ],
+  [
+   null,
+   "V-League",
+   "Vietnam",
+   "TIER_FOUR"
+  ],
+  [
+   "WPL",
+   "Welsh Premier League",
+   "Wales",
+   "TIER_FOUR"
+  ],
+  [
+   "CLF",
+   "Club Friendlies",
+   "World",
+   "TIER_FOUR"
+  ],
+  [
+   "IFL",
+   "International Friendlies",
+   "World",
+   "TIER_FOUR"
+  ],
+  [
+   "FCWC",
+   "FIFA Club World Cup",
+   "World",
+   "TIER_TWO"
+  ],
+  [
+   "WC",
+   "FIFA World Cup",
+   "World",
+   "TIER_ONE"
+  ],
+  [
+   "QCCF",
+   "WC Qualification CONCACAF",
+   "World",
+   "TIER_FOUR"
+  ],
+  [
+   "OLY",
+   "Summer Olympics",
+   "World",
+   "TIER_FOUR"
+  ],
+  [
+   "WCF",
+   "FIFA Women's World Cup",
+   "World",
+   "TIER_TWO"
+  ]
+ ]
+}
