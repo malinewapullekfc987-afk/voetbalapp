@@ -85,7 +85,7 @@ function lineChart(pts, fmt, invert) {   // pts: [[label, value]]
 const wdl = p => `<div class='wdl' title='thuis / gelijk / uit'><i class='h' style='width:${p[0] * 100}%'></i><i class='x' style='width:${p[1] * 100}%'></i><i class='a' style='width:${p[2] * 100}%'></i></div>`;
 
 /* ---------- gedeelde onderdelen ---------- */
-const srcLine = (b, extra) => `<div class='mut small'>Bron: ${esc(b.source.name)} · ${b.source.official ? 'officieel' : 'niet-officieel'} · bijgewerkt ${fd(b.updated_at)}${extra || ''}</div>`;
+const srcLine = (b, extra) => `<div class='mut small'>Bron: ${esc(b.source.name)} · ${b.source.official ? 'officieel' : 'niet-officieel'} · bijgewerkt ${fd(b.updated_at)}${extra || ''}${b.attribution ? ' · ' + esc(b.attribution) : ''}</div>`;
 function matchRow(m, label, linkId) {
   const done = m.hg != null || m.status === 'gespeeld';
   const sc = done ? `${m.hg == null ? '–' : m.hg} - ${m.ag == null ? '–' : m.ag}` : (m.status === 'uitgesteld' ? 'uitg.' : fd(m.start, {hour: '2-digit', minute: '2-digit'}));
@@ -105,6 +105,7 @@ function teamCard(c, t) {
 }
 async function home() {
   const [h, teams, idx] = await Promise.all([get('home.json'), get('teams.json'), get('index.json')]);
+  const pro = await get('pro.json').catch(() => null);
   const sn = {}; idx.series.forEach(s => sn[s.id] = s.name);
   let html = `<input id='q' type='search' placeholder='Zoek een club of ploeg…' autocomplete='off' aria-label='zoeken'><div id='res'></div>`;
   const fv = favs();
@@ -113,6 +114,7 @@ async function home() {
     html += `<h2>Favoriete ploegen</h2>` + fv.map(id => byId[id] ? teamCard(...byId[id]) : (() => { const t = teams.find(x => x.id === id); return t ? `<a class='card link' href='#/team/${id}'><div class='row'><b>${esc(t.name)}</b>${favBtn(id)}</div></a>` : ''; })()).join('');
   }
   h.clubs.forEach(c => { html += `<h2>Dashboard ${esc(c.name)}</h2>` + c.teams.map(t => teamCard(c, t)).join(''); });
+  if (pro) html += `<h2>Profcompetities</h2>` + (pro.enabled === false ? `<div class='note info'>${esc(pro.message)}</div>` : pro.competitions.map(c => `<div class='card'><div class='row'><h3>${esc(c.name)}</h3><span class='mut small'>${esc(c.country)}</span></div>${c.top.map(t => `<a class='k' href='#/team/${t.team_id}/${c.id}'><span>${t.position}. ${esc(t.name)}</span><b>${t.points} ptn · ${t.played} gesp.</b></a>`).join('')}<div class='mut small'>${c.n_remaining} wedstrijden te gaan${c.kind === 'beker' ? ' · geen eindstandvoorspelling voor dit toernooiformat' : ''}</div></div>`).join('') + `<div class='mut small'>${esc(pro.attribution)}. Niet-officiële gegevens, enige vertraging mogelijk.</div>` + (pro.errors && pro.errors.length ? `<div class='note'>Bij de laatste update gaf een deel van de profgegevens een fout.</div>` : ''));
   html += `<h2>Recente uitslagen</h2><div class='card'>${h.recent.slice(0, 10).map(m => matchRow(m, m.team + ' · ' + m.series, m.team_id)).join('') || `<div class='mut'>Nog geen uitslagen.</div>`}</div>`;
   html += `<h2>Komende wedstrijden</h2><div class='card'>${h.upcoming.slice(0, 10).map(m => matchRow(m, m.team + ' · ' + m.series, m.team_id)).join('') || `<div class='mut'>Geen geplande wedstrijden.</div>`}</div>`;
   html += `<h2>Belangrijkste voorspellingen</h2><div class='card'>${h.predictions.slice(0, 6).map(p => `<a class='k' href='#/team/${p.team_id}/${p.series_id}'><span>${esc(p.team)}<br><span class='mut small'>${esc(p.series)} · verwacht plaats ${n1(p.exp_pos)}</span></span><b>${pct(p.p_first)}</b></a>`).join('') || `<div class='mut'>Nog geen voorspellingen beschikbaar.</div>`}<div class='note info small'>Kans op de titel, berekend uit de huidige stand en het resterende programma. Een berekende waarschijnlijkheid is geen zekerheid.</div></div>`;

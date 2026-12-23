@@ -103,7 +103,7 @@ def build_competition(code, kind, std, mt, ts, n_sim):
     b = update.build_series('FD_' + code, {'name': name, 'official': rows or None, 'participants': parts}, ms, {}, n_sim, ts)
     b['kind'] = kind
     b['country'] = country
-    b['source'] = {'name': 'football-data.org (gratis plan, niet-officiîl)', 'official': False}
+    b['source'] = {'name': 'football-data.org (gratis plan, niet-officieel)', 'official': False}
     b['attribution'] = ATTRIBUTION
     return b
 
