@@ -1,0 +1,44 @@
+name: PatchPro
+on: workflow_dispatch
+permissions:
+  contents: write
+jobs:
+  patch:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: App en planning uitbreiden met profcompetities
+        run: |
+          python3 - <<'PY'
+          NL = chr(10)
+          DOLLAR = chr(36)
+          def swap(path, old, new):
+              s = open(path).read()
+              assert s.count(old) == 1, path + ': niet precies 1x gevonden: ' + old[:70]
+              open(path, 'w').write(s.replace(old, new))
+          A = 'docs/app.js'
+          load = "const [h, teams, idx] = await Promise.all([get('home.json'), get('teams.json'), get('index.json')]);"
+          swap(A, load, load + NL + "  const pro = await get('pro.json').catch(() => null);")
+          section = """if (pro) html += `<h2>Profcompetities</h2>` + (pro.enabled === false ? `<div class='note info'>${esc(pro.message)}</div>` : pro.competitions.map(c => `<div class='card'><div class='row'><h3>${esc(c.name)}</h3><span class='mut small'>${esc(c.country)}</span></div>${c.top.map(t => `<a class='k' href='#/team/${t.team_id}/${c.id}'><span>${t.position}. ${esc(t.name)}</span><b>${t.points} ptn · ${t.played} gesp.</b></a>`).join('')}<div class='mut small'>${c.n_remaining} wedstrijden te gaan${c.kind === 'beker' ? ' · geen eindstandvoorspelling voor dit toernooiformat' : ''}</div></div>`).join('') + `<div class='mut small'>${esc(pro.attribution)}. Niet-officiële gegevens, enige vertraging mogelijk.</div>` + (pro.errors && pro.errors.length ? `<div class='note'>Bij de laatste update gaf een deel van de profgegevens een fout.</div>` : ''));"""
+          anchor = "html += `<h2>Recente uitslagen</h2>"
+          swap(A, anchor, section + NL + "  " + anchor)
+          swap(A, "${extra || ''}</div>`;", "${extra || ''}${b.attribution ? ' · ' + esc(b.attribution) : ''}</div>`;")
+          W = '.github/workflows/update.yml'
+          step = NL.join(['      - name: Profcompetities (football-data.org)',
+                          '        env:',
+                          '          FD_TOKEN: ' + DOLLAR + '{{ secrets.FOOTBALL_DATA_TOKEN }}',
+                          '        run: python -m pipeline.pro',
+                          '        continue-on-error: true'])
+          marker = '      - name: Samenvatting en iconen'
+          swap(W, marker, step + NL + marker)
+          swap('pipeline/pro.py', 'niet-offici' + chr(238) + 'l', 'niet-officieel')
+          print('app en planning aangepast')
+          PY
+      - name: Opslaan
+        run: |
+          git config user.name "github-actions"
+          git config user.email "actions@github.com"
+          git add docs/app.js .github/workflows/update.yml pipeline/pro.py
+          git commit -m "Profcompetities in app en planning" || echo "niets te wijzigen"
+          git pull --rebase
+          git push
