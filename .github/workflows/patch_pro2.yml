@@ -1,4 +1,4 @@
-name: PatchPro
+name: PatchPro2
 on: workflow_dispatch
 permissions:
   contents: write
@@ -7,7 +7,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - name: App en planning uitbreiden met profcompetities
+      - name: App uitbreiden met profcompetities
         run: |
           python3 - <<'PY'
           NL = chr(10)
@@ -23,22 +23,14 @@ jobs:
           anchor = "html += `<h2>Recente uitslagen</h2>"
           swap(A, anchor, section + NL + "  " + anchor)
           swap(A, "${extra || ''}</div>`;", "${extra || ''}${b.attribution ? ' · ' + esc(b.attribution) : ''}</div>`;")
-          W = '.github/workflows/update.yml'
-          step = NL.join(['      - name: Profcompetities (football-data.org)',
-                          '        env:',
-                          '          FD_TOKEN: ' + DOLLAR + '{{ secrets.FOOTBALL_DATA_TOKEN }}',
-                          '        run: python -m pipeline.pro',
-                          '        continue-on-error: true'])
-          marker = '      - name: Samenvatting en iconen'
-          swap(W, marker, step + NL + marker)
           swap('pipeline/pro.py', 'niet-offici' + chr(238) + 'l', 'niet-officieel')
-          print('app en planning aangepast')
+          print('app aangepast')
           PY
       - name: Opslaan
         run: |
           git config user.name "github-actions"
           git config user.email "actions@github.com"
-          git add docs/app.js .github/workflows/update.yml pipeline/pro.py
+          git add docs/app.js pipeline/pro.py
           git commit -m "Profcompetities in app en planning" || echo "niets te wijzigen"
           git pull --rebase
           git push

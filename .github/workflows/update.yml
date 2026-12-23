@@ -23,6 +23,11 @@ jobs:
         run: python -m unittest discover -s tests
       - name: Gegevens ophalen en voorspellingen berekenen
         run: python -m pipeline.update
+      - name: Profcompetities (football-data.org)
+        env:
+          FD_TOKEN: ${{ secrets.FOOTBALL_DATA_TOKEN }}
+        run: python -m pipeline.pro
+        continue-on-error: true
       - name: Samenvatting en iconen
         run: |
           python -m pipeline.summary
