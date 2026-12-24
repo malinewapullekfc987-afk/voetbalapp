@@ -1,7 +1,7 @@
 """Profcompetities via football-data.org (gratis plan, 12 competities). Vereist het geheim FD_TOKEN.
 
 LET OP: de vorm van de API-antwoorden is afgeleid uit de documentatie en nog NIET met een echte sleutel
-getest. Gebruik daarom de ruwe antwoorden (data/probe_pro) om dit na de eerste echte run te controleren."""
+getest. Gebruik daarom de ruwe antwoorden (data/state/probe_pro) om dit na de eerste echte run te controleren."""
 import datetime as dt, json, os, pathlib, time, urllib.error, urllib.request
 from pipeline import evaluate, update
 from engine import model
@@ -28,6 +28,7 @@ class FDClient:
                 req = urllib.request.Request(BASE + path, headers={'X-Auth-Token': self.token, 'User-Agent': 'voetbalapp'})
                 with urllib.request.urlopen(req, timeout=30) as r:
                     data = json.loads(r.read().decode('utf-8'))
+                self.save(path, data)
                 time.sleep(self.pause)
                 return data
             except urllib.error.HTTPError as e:
@@ -37,6 +38,17 @@ class FDClient:
                 last = e
                 time.sleep(5 * (attempt + 1))
         raise RuntimeError(f'{path} mislukt: {last}')
+
+    def save(self, path, data):
+        """Bewaart per antwoord eenmalig een steekproef, om de vorm van de API te kunnen controleren."""
+        try:
+            d = update.ROOT / "data" / "state" / "probe_pro"
+            d.mkdir(parents=True, exist_ok=True)
+            f = d / (path.replace("/", "_") + ".json")
+            if not f.exists():
+                f.write_text(json.dumps(data)[:300000])
+        except Exception:
+            pass
 
     def standings(self, code):
         return self.get(f'competitions/{code}/standings')
