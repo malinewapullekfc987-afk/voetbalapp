@@ -1,0 +1,44 @@
+name: PatchPro3
+on: workflow_dispatch
+permissions:
+  contents: write
+jobs:
+  patch:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Ruwe steekproef van football-data.org bewaren
+        run: |
+          python3 - <<'PY'
+          NL = chr(10)
+          def swap(path, old, new):
+              s = open(path).read()
+              assert s.count(old) == 1, path + ': niet precies 1x gevonden: ' + old[:70]
+              open(path, 'w').write(s.replace(old, new))
+          P = 'pipeline/pro.py'
+          swap(P, '(data/probe_pro)', '(data/state/probe_pro)')
+          swap(P, '                time.sleep(self.pause)', '                self.save(path, data)' + NL + '                time.sleep(self.pause)')
+          method = NL.join([
+              '    def save(self, path, data):',
+              '        """Bewaart per antwoord eenmalig een steekproef, om de vorm van de API te kunnen controleren."""',
+              '        try:',
+              '            d = update.ROOT / "data" / "state" / "probe_pro"',
+              '            d.mkdir(parents=True, exist_ok=True)',
+              '            f = d / (path.replace("/", "_") + ".json")',
+              '            if not f.exists():',
+              '                f.write_text(json.dumps(data)[:300000])',
+              '        except Exception:',
+              '            pass',
+              '',
+              '    def standings(self, code):'])
+          swap(P, '    def standings(self, code):', method)
+          print('pro.py aangepast')
+          PY
+      - name: Opslaan
+        run: |
+          git config user.name "github-actions"
+          git config user.email "actions@github.com"
+          git add pipeline/pro.py
+          git commit -m "Pro: steekproef van ruwe API-antwoorden bewaren" || echo "niets te wijzigen"
+          git pull --rebase
+          git push
