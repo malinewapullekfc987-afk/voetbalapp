@@ -28,28 +28,33 @@ const confCls = l => l === 'hoog' ? 'ok' : l === 'laag' ? 'warn' : '';
 
 /* ---------- simulatie in de browser (zelfde model als de dagelijkse berekening) ---------- */
 function poisson(lam) { const L = Math.exp(-lam); let k = 0, p = 1; do { k++; p *= Math.random(); } while (p > L); return k - 1; }
-function simulate(b, n, tid) {
+function simulate(b, n, tid, fix = {}) {
   const ids = b.own.map(r => r.team_id), idx = {}; ids.forEach((t, i) => idx[t] = i);
   const N = ids.length, base = b.own.map(r => [r.points, r.wins, r.goals_for, r.goals_against]);
-  const rem = b.matches.filter(m => b.forecasts[m.id]).map(m => ({h: idx[m.home.id], a: idx[m.away.id], lh: b.forecasts[m.id].lam_h, la: b.forecasts[m.id].lam_a}));
+  const rem = b.matches.filter(m => b.forecasts[m.id]).map(m => ({h: idx[m.home.id], a: idx[m.away.id], lh: b.forecasts[m.id].lam_h, la: b.forecasts[m.id].lam_a, want: fix[m.id] ? (fix[m.id] === 'D' ? 0 : ((fix[m.id] === 'W') === (m.home.id === tid) ? 1 : -1)) : null}));
+  const myPos = new Int32Array(n);
   const cnt = ids.map(() => new Array(N).fill(0)), sumP = new Array(N).fill(0), sumPts = new Array(N).fill(0), mine = new Float32Array(n);
   const ti = idx[tid], pos = new Array(N), order = ids.map((_, i) => i);
   const P = new Float64Array(N), W = new Float64Array(N), F = new Float64Array(N), A = new Float64Array(N), R = new Float64Array(N);
   for (let s = 0; s < n; s++) {
     for (let i = 0; i < N; i++) { P[i] = base[i][0]; W[i] = base[i][1]; F[i] = base[i][2]; A[i] = base[i][3]; R[i] = Math.random(); }
     for (const m of rem) {
-      const g1 = poisson(m.lh), g2 = poisson(m.la);
+      let g1 = poisson(m.lh), g2 = poisson(m.la);
+      for (let k = 0; m.want !== null && Math.sign(g1 - g2) !== m.want && k < 200; k++) { g1 = poisson(m.lh); g2 = poisson(m.la); }
+      if (m.want !== null && Math.sign(g1 - g2) !== m.want) { g1 = m.want > 0 ? 1 : 0; g2 = m.want < 0 ? 1 : 0; }
       F[m.h] += g1; A[m.h] += g2; F[m.a] += g2; A[m.a] += g1;
       if (g1 > g2) { P[m.h] += 3; W[m.h]++; } else if (g1 < g2) { P[m.a] += 3; W[m.a]++; } else { P[m.h]++; P[m.a]++; }
     }
     order.sort((x, y) => (P[y] - P[x]) || (W[y] - W[x]) || ((F[y] - A[y]) - (F[x] - A[x])) || (F[y] - F[x]) || (R[y] - R[x]));
     for (let r = 0; r < N; r++) { cnt[order[r]][r]++; sumP[order[r]] += r + 1; }
     for (let i = 0; i < N; i++) sumPts[i] += P[i];
-    mine[s] = P[ti];
+    mine[s] = P[ti]; myPos[s] = order.indexOf(ti) + 1;
   }
   const out = {n, teams: {}};
   ids.forEach((t, i) => { out.teams[t] = {probs: cnt[i].map(c => c / n), expPos: sumP[i] / n, expPts: sumPts[i] / n}; });
   const sorted = Array.from(mine).sort((a, b) => a - b), q = p => sorted[Math.min(n - 1, Math.floor(p * n))];
+  const ps = Array.from(myPos).sort((a, b) => a - b), qp = p => ps[Math.min(n - 1, Math.floor(p * n))];
+  out.scenPos = [qp(0.1), qp(0.5), qp(0.9)];
   out.scen = {optimistisch: q(0.9), realistisch: q(0.5), pessimistisch: q(0.1)};
   const pr = out.teams[tid].probs; let acc = 0, med = N;
   for (let r = 0; r < N; r++) { acc += pr[r]; if (acc >= 0.5) { med = r + 1; break; } }
@@ -139,7 +144,7 @@ async function teamPage(tid, sid) {
   if (!sid || !e.series.includes(sid)) sid = e.series.find(s => meta[s] && meta[s].check !== 'geen_klassement' && meta[s].check !== 'geen_officiele_stand' && meta[s].n_played > 0) || e.series[0];
   if (!sid) return view(`<div class='card'><h1>${esc(e.name)}</h1><div class='note'>Voor deze ploeg is geen competitiereeks gevonden.</div></div>`);
   const b = await get('series/' + sid + '.json');
-  CUR = {b, tid, sid, mode: ls.get('mode', 'snel')};
+  CUR = {b, tid, sid, mode: ls.get('mode', 'snel'), fix: ls.get('fix:' + sid + ':' + tid, {})};
   const name = (b.teams[tid] || {}).name || e.name;
   const off = (b.official || []).find(r => r.team_id === tid), own = b.own.find(r => r.team_id === tid);
   const hasTable = !!(off && off.points != null), snap = hasTable ? {pos: off.position, pts: off.points, g: off.played, w: off.won, d: off.drawn, l: off.lost, gf: off.gf, ga: off.ga} : null;
@@ -157,6 +162,8 @@ async function teamPage(tid, sid) {
     html += `<h2>Voorspelling eindstand</h2><div class='card'><div class='row'><div class='seg' id='modes'><button data-act='mode' data-m='snel' class='${CUR.mode === 'snel' ? 'on' : ''}'>Snelle analyse</button><button data-act='mode' data-m='uitgebreid' class='${CUR.mode === 'uitgebreid' ? 'on' : ''}'>Uitgebreid</button></div></div><div id='pred'><div class='spin'>Berekenen…</div></div></div>`;
   }
   const mine = b.matches.filter(m => m.home.id === tid || m.away.id === tid);
+  const open = mine.filter(m => b.forecasts[m.id]);
+  if (html.includes("id='pred'") && open.length) html += `<h2>Wat-als-simulator</h2><div class='card'><div class='mut small'>Kies zelf een resultaat; de voorspelling hierboven rekent opnieuw. Alleen op dit toestel, officiële uitslagen veranderen niet.</div>${open.map(m => { const home = m.home.id === tid; return `<div class='k'><span>${fds(m.start)} · ${home ? 'thuis' : 'uit'} · ${esc((home ? m.away : m.home).name)}</span><select data-fix='${m.id}' aria-label='resultaat'>${[['', '?'], ['W', 'winst'], ['D', 'gelijk'], ['L', 'verlies']].map(([v, l]) => `<option value='${v}' ${(CUR.fix[m.id] || '') === v ? 'selected' : ''}>${l}</option>`).join('')}</select></div>`; }).join('')}</div>`;
   const rem = mine.filter(m => m.status === 'gepland' || m.status === 'uitgesteld'), done = mine.filter(m => m.status === 'gespeeld');
   html += `<h2>Komende wedstrijden (${rem.length})</h2><div class='card' id='prog'>${progHtml(b, tid, rem)}</div>`;
   html += `<h2>Uitslagen</h2><div class='card'>${done.slice().reverse().slice(0, 12).map(m => `<div class='m'><div class='d'>${fds(m.start)}</div><div>${esc(m.home.name)} – ${esc(m.away.name)}${m.forfeit ? `<div class='mut small'>forfait</div>` : ''}</div><div class='sc'>${m.home_goals == null ? 'ff' : m.home_goals + ' - ' + m.away_goals}</div></div>`).join('') || `<div class='mut'>Nog geen uitslagen.</div>`}</div>`;
@@ -168,6 +175,10 @@ async function teamPage(tid, sid) {
   html += `<h2>Ontbrekende of onzekere gegevens</h2><div class='card'><ul class='tl'>${miss.map(x => `<li>${esc(x)}</li>`).join('')}</ul></div>`;
   view(html);
   const sel = $('#ser'); if (sel) sel.addEventListener('change', () => { location.hash = '#/team/' + tid + '/' + sel.value; });
+  document.querySelectorAll('[data-fix]').forEach(x => x.addEventListener('change', () => {
+    if (x.value) CUR.fix[x.dataset.fix] = x.value; else delete CUR.fix[x.dataset.fix];
+    ls.set('fix:' + sid + ':' + tid, CUR.fix); runPred();
+  }));
   if ($('#pred')) setTimeout(runPred, 30);
 }
 function progHtml(b, tid, rem) {
@@ -185,7 +196,7 @@ function runPred() {
   if (!CUR) return; const {b, tid, mode} = CUR, n = mode === 'uitgebreid' ? 20000 : 1000, el = $('#pred'); if (!el) return;
   el.innerHTML = `<div class='spin'>${n.toLocaleString('nl-BE')} simulaties uitvoeren…</div>`;
   setTimeout(() => {
-    const t0 = performance.now(), res = simulate(b, n, tid), ms = Math.round(performance.now() - t0);
+    const t0 = performance.now(), res = simulate(b, n, tid, CUR.fix), ms = Math.round(performance.now() - t0);
     const me = res.teams[tid], off = (b.official || []).find(r => r.team_id === tid), cur = off ? off.position : null, N = me.probs.length;
     const up = cur ? me.probs.slice(0, cur - 1).reduce((s, x) => s + x, 0) : null, down = cur ? me.probs.slice(cur).reduce((s, x) => s + x, 0) : null;
     const d = cur ? me.expPos - cur : 0, dc = d < -0.15 ? 'pos' : d > 0.15 ? 'neg' : 'neu', ptsLeft = off ? me.expPts - off.points : null;
@@ -193,7 +204,7 @@ function runPred() {
     h += `<div class='mut small' style='margin:8px 0 2px'>Kans per eindpositie (%)</div>${posChart(me.probs, cur)}`;
     h += `<div class='k'><span>Kans hoger te eindigen dan nu</span><b class='pos'>${pct(up)}</b></div><div class='k'><span>Kans lager te eindigen dan nu</span><b class='neg'>${pct(down)}</b></div>`;
     if (ptsLeft != null) h += `<div class='k'><span>Verwachte punten uit resterende wedstrijden</span><b>${n1(ptsLeft)}</b></div>`;
-    h += `<div class='k'><span>Scenario's (eindpunten)</span><b><span class='pos'>${Math.round(res.scen.optimistisch)}</span> · ${Math.round(res.scen.realistisch)} · <span class='neg'>${Math.round(res.scen.pessimistisch)}</span></b></div><div class='mut small'>optimistisch (90e percentiel) · realistisch (mediaan) · pessimistisch (10e percentiel)</div>`;
+    h += `<div class='k'><span>Scenario's (eindpunten)</span><b><span class='pos'>${Math.round(res.scen.optimistisch)}</span> · ${Math.round(res.scen.realistisch)} · <span class='neg'>${Math.round(res.scen.pessimistisch)}</span></b></div><div class='k'><span>Scenario's (eindplaats)</span><b><span class='pos'>${ord(res.scenPos[0])}</span> · ${ord(res.scenPos[1])} · <span class='neg'>${ord(res.scenPos[2])}</span></b></div><div class='mut small'>optimistisch (90e percentiel) · realistisch (mediaan) · pessimistisch (10e percentiel)</div>`;
     h += `<div class='k' style='margin-top:8px'><span>Betrouwbaarheid</span><b>${res.conf.pct}% ${pill(confCls(res.conf.level), res.conf.level)}</b></div>`;
     h += `<div class='mut small'>${res.conf.reasons.length ? 'Onzeker door: ' + res.conf.reasons.map(esc).join('; ') + '.' : 'Geen bijzondere onzekerheidsfactoren gevonden in de gebruikte gegevens.'} Dit percentage meet hoe stabiel de eindpositie over de simulaties is, niet hoe vaak het model gelijk had (zie Nauwkeurigheid).</div>`;
     h += `<div class='mut small'>${n.toLocaleString('nl-BE')} simulaties in ${ms} ms · model ${esc(b.model.version)} · een berekende waarschijnlijkheid is geen zekerheid.</div>`;
